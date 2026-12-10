@@ -1,5 +1,5 @@
 {
-  "siteUrl": "https://githubbest729.github.io/saudiarabiupdates/",
+  "siteUrl": "https://saudiupdates.netlify.app/",
   "timezone": "Asia/Riyadh",
   "dataUrl": "./data/daily-news.json",
   "flagsUrl": "./data/feature-flags.json",
