@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T07:51:16.236Z",
-  "generatedAtKSA": "2026-12-23T10:51:16+03:00",
+  "generatedAt": "2026-12-23T15:47:10.376Z",
+  "generatedAtKSA": "2026-12-23T18:47:10+03:00",
   "timezone": "Asia/Riyadh",
-  "edition": "2026-12-23-AM",
+  "edition": "2026-12-23-PM",
   "sample": false,
   "sources": [
     {
@@ -115,15 +115,15 @@
     "sourcesTried": 13,
     "sourcesOk": 12,
     "fetched": 400,
-    "irrelevant": 191,
-    "duplicates": 20,
-    "carriedOver": 127,
+    "irrelevant": 181,
+    "duplicates": 14,
+    "carriedOver": 151,
     "published": 200,
     "sources": {
       "arab-news-ksa": {
         "status": "ok",
         "items": 100,
-        "kept": 3,
+        "kept": 8,
         "usedFallback": true,
         "fallbackError": "HTTP 403",
         "error": null
@@ -131,7 +131,7 @@
       "saudi-gazette": {
         "status": "ok",
         "items": 50,
-        "kept": 31,
+        "kept": 29,
         "usedFallback": false,
         "fallbackError": null,
         "error": null
@@ -139,15 +139,15 @@
       "asharq-al-awsat": {
         "status": "ok",
         "items": 300,
-        "kept": 7,
+        "kept": 10,
         "usedFallback": false,
         "fallbackError": null,
         "error": null
       },
       "al-arabiya-ksa": {
         "status": "ok",
-        "items": 51,
-        "kept": 3,
+        "items": 69,
+        "kept": 6,
         "usedFallback": true,
         "fallbackError": "HTTP 403",
         "error": null
@@ -163,7 +163,7 @@
       "al-watan": {
         "status": "ok",
         "items": 30,
-        "kept": 13,
+        "kept": 10,
         "usedFallback": false,
         "fallbackError": null,
         "error": null
@@ -195,7 +195,7 @@
       "sabq": {
         "status": "ok",
         "items": 50,
-        "kept": 6,
+        "kept": 11,
         "usedFallback": false,
         "fallbackError": null,
         "error": null
@@ -211,7 +211,7 @@
       "argaam": {
         "status": "ok",
         "items": 100,
-        "kept": 15,
+        "kept": 13,
         "usedFallback": true,
         "fallbackError": "no items in feed",
         "error": null
@@ -219,7 +219,7 @@
       "alarabiya-ar": {
         "status": "ok",
         "items": 100,
-        "kept": 2,
+        "kept": 1,
         "usedFallback": true,
         "fallbackError": "HTTP 403",
         "error": null
@@ -227,6 +227,1512 @@
     }
   },
   "articles": [
+    {
+      "id": "a18uks6e",
+      "title": "Riyadh, Bucharest Pursue Investment Agreements and Energy MoU",
+      "summary": "",
+      "url": "https://english.aawsat.com/node/5356077",
+      "source": {
+        "id": "asharq-al-awsat",
+        "name": "Asharq Al-Awsat",
+        "verified": true,
+        "saudiOnly": false,
+        "priority": 3
+      },
+      "publishedAt": "2026-12-23T15:45:59.000Z",
+      "image": "https://english.aawsat.com/s3/files/styles/414x217/public/2026-12/1922703_0.jpeg.webp",
+      "tags": [
+        "BUSINESS"
+      ],
+      "lang": "en",
+      "category": "economy",
+      "alsoBy": []
+    },
+    {
+      "id": "a14640bq",
+      "title": "نائب وزير الخارجية يشارك في المنتدى العربي الروسي على المستوى الوزاري في دورته السابعة",
+      "summary": "نائب وزير الخارجية يشارك في المنتدى العربي الروسي على المستوى الوزاري في دورته السابعة &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5iLXc4eHRsdVh5RHZhbW92UjJDTUp0WldWYWhYUVd2blNteUU4VVh0VU9qS0wzVk8waG5GNWZHRmJqUW9qQ3p3?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T15:42:29.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1kcsvkq",
+      "title": "براءة اختراع أمريكية لجامعتي طيبة وتبوك في علاج السرطان المناعي",
+      "summary": "حصلت جامعتا طيبة وتبوك على براءة اختراع أمريكية مشتركة لتطوير مثبطات جزيئية صغيرة في مجال العلاج المناعي الموجّه للسرطان. واستهدف البحث الحد من ارتباط بروتيني PD-1 وPD-L1، ورشّح 9 مركبات من أصل نحو 1,900 مركب فُحصت مخبرياً.",
+      "url": "https://sabq.org/article/6u1ak00",
+      "source": {
+        "id": "sabq",
+        "name": "صحيفة سبق",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T15:40:00.000Z",
+      "image": "https://media.sabq.org/news/2026/12/8498376a-ee25-4ef1-9c44-a0a2e28e31f8/w768.webp",
+      "tags": [
+        "تقنية"
+      ],
+      "lang": "ar",
+      "category": "tech",
+      "alsoBy": []
+    },
+    {
+      "id": "a17uvld5",
+      "title": "وزارة الداخلية الكويتية تعلن إحباط «مخطط إرهابي» لاستهداف إحدى المنشآت الحيوية",
+      "summary": "وزارة الداخلية الكويتية تعلن إحباط «مخطط إرهابي» لاستهداف إحدى المنشآت الحيوية &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5hZmIyaDZMaG45WkpQMC04N1dGTW1md3dYeDNjdkVtX1c1NklhTkpZSG5mbFp2RUswdEpHTTVMN2J3bm1BSXhJ?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T15:38:40.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "alhicdk",
+      "title": "16.5% نمو شهري بصادرات النفط السعودي",
+      "summary": "",
+      "url": "https://www.alwatan.com.sa/article/165-%D9%86%D9%85%D9%88-%D8%B4%D9%87%D8%B1%D9%8A-%D8%A8%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A",
+      "source": {
+        "id": "al-watan",
+        "name": "Al-Watan",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 6
+      },
+      "publishedAt": "2026-12-23T15:38:27.000Z",
+      "image": "https://media.alwatan.com.sa/uploads/2026/12/1798040279923-553961648.jpg",
+      "tags": [
+        "اقتصاد"
+      ],
+      "lang": "ar",
+      "category": "economy",
+      "alsoBy": []
+    },
+    {
+      "id": "a1umpi3h",
+      "title": "زراعة الهليون في نجران تفتح آفاقًا لتنويع المحاصيل المحلية",
+      "summary": "تجربة زراعية في نجران تستهدف إدخال محصول الهليون المعمر إلى البيئة المحلية لتنويع الإنتاج وإتاحة فرص تسويقية إضافية للمزارعين",
+      "url": "https://www.alwatan.com.sa/article/%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D9%8A%D9%88%D9%86-%D9%81%D9%8A-%D9%86%D8%AC%D8%B1%D8%A7%D9%86-%D8%AA%D9%81%D8%AA%D8%AD-%D8%A2%D9%81%D8%A7%D9%82%D8%A7-%D9%84%D8%AA%D9%86%D9%88%D9%8A%D8%B9",
+      "source": {
+        "id": "al-watan",
+        "name": "Al-Watan",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 6
+      },
+      "publishedAt": "2026-12-23T15:31:21.000Z",
+      "image": "https://media.alwatan.com.sa/uploads/2026/12/1798039853601-206683648.jpg",
+      "tags": [
+        "محليات"
+      ],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "ajz7prx",
+      "title": "أشجار العتم في عسير.. إرث طبيعي يحمي التربة والتنوع الأحيائي",
+      "summary": "تسهم أشجار العتم، أو الزيتون البري، في تثبيت تربة جبال عسير والحد من انجرافها، وتوفر موائل للكائنات الفطرية. وتنتشر بكثافة على ارتفاعات بين 1500 و2000 متر، فيما تهددها ممارسات الاحتطاب والتوسع العمراني، وتبرز أهمية حمايتها وإكثارها نظراً إلى بطء نموها.",
+      "url": "https://sabq.org/article/9x2huqh",
+      "source": {
+        "id": "sabq",
+        "name": "صحيفة سبق",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T15:30:00.000Z",
+      "image": "https://media.sabq.org/news/2026/12/b6988bf9-b51b-40ec-abe5-6c14db4ac3da/w1600.webp",
+      "tags": [
+        "محليات"
+      ],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1xnolgm",
+      "title": "أقصى للمولدات توقّع اتفاقية للاستحواذ على 51% من شركة أنظمة الخريف للطاقة (جلف باور)",
+      "summary": "أقصى للمولدات توقّع اتفاقية للاستحواذ على 51% من شركة أنظمة الخريف للطاقة (جلف باور) &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE16RFVPaGZyVW9wU3BkVkpuYjMwRkVtTE1kcWYtX3NrbXVyY0Zhd3lNTzlqNmtqa04zLVhSSTJoMlh0bW9WN3NB?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T15:29:01.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "ai8zp9w",
+      "title": "الكويت تعلن إحباط «مخطط إرهابي»",
+      "summary": "الكويت تعلن إحباط «مخطط إرهابي» &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ZQ0EzZjhWaHlhc2NaQ0ItYjN6MV9jaUhFbjFtYm5UVUJjamlZd3l2OEtXanh4WExoWmk4YWpGcV9idlpHUEg4?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T15:28:26.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a11splsq",
+      "title": "\"شنان جودة\" يحقق كأس الحفل الثامن لموسم 1448هـ بميدان الملك سعود للفروسية بالقصيم",
+      "summary": "\"شنان جودة\" يحقق كأس الحفل الثامن لموسم 1448هـ بميدان الملك سعود للفروسية بالقصيم &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tQnJ1aFRxSDZxVmF5dnJ4SmFpdnJ4VVh5dGVzZEpKaXBtQWJOampISUlhTXQtcm1mam9kX2EtYmc3ajVxcTVN?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T15:22:37.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a14emj3f",
+      "title": "رئيس الفيفا يزور \"درة المستقبل\" بعد اكتمال جاهزيته",
+      "summary": "رئيس الفيفا يزور \"درة المستقبل\" بعد اكتمال جاهزيته &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9MUS1tVS05cWprbXU2SC1sMHdXYjJBVlVvWW9KMWR3UEY5WDVoWlFVMnJQZVVJRDJSUUdUeWgtVnZjRWVVUmo4?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T15:22:37.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "aglgs9y",
+      "title": "«ريف» تستعرض دراسة ترصد احتياجات الأفلاج وفرصها التنموية الواعدة",
+      "summary": "استعرضت جمعية تنمية المجتمعات الريفية «ريف»، الثلاثاء، دراسة لرصد احتياجات محافظة الأفلاج وفرصها التنموية، ضمن مبادرة «تمكين» التي أطلقها أمير منطقة الرياض. وتهدف الدراسة إلى دعم القرارات وتحديد المشروعات ذات الأولوية وتوجيه الموارد، إلى جانب تعزيز التنسيق بين الجهات المعنية.",
+      "url": "https://sabq.org/article/bf3zzwf",
+      "source": {
+        "id": "sabq",
+        "name": "صحيفة سبق",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T15:16:00.000Z",
+      "image": "https://media.sabq.org/news/2026/12/d7971106-f1a3-45ba-a472-3740f9e67dbd/w1600.webp",
+      "tags": [
+        "محليات"
+      ],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1sishba",
+      "title": "ولي العهد يهنئ رئيس وزراء دومينيكا بمناسبة إعادة انتخابه",
+      "summary": "بعث صاحب السمو الملكي الأمير محمد بن سلمان بن عبدالعزيز آل سعود، ولي العهد رئيس مجلس الوزراء، برقية تهنئة إلى رئيس وزراء كومنولث دومينيكا روزفلت سكيريت، بمناسبة إعادة انتخابه. وأعرب سموه عن تمنياته له بالتوفيق والسداد، ولشعب دومينيكا الصديق بمزيد من التقدم والرقي.",
+      "url": "https://sabq.org/article/f1zie4q",
+      "source": {
+        "id": "sabq",
+        "name": "صحيفة سبق",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T15:12:52.000Z",
+      "image": "https://media.sabq.org/news/2026/11/33b38074-1a90-4fa7-8984-fdb942fbad63/w1024.webp",
+      "tags": [
+        "محليات"
+      ],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": [
+        "جريدة الرياض"
+      ]
+    },
+    {
+      "id": "a1fi21it",
+      "title": "ماريسكا يعلن غياب كوفاسيتش عن مانشستر سيتي",
+      "summary": "ماريسكا يعلن غياب كوفاسيتش عن مانشستر سيتي &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5lajVWNWp6ai04SWZ0YXZreGh4cHZwUGlnSmNUNzdGb0kxOEFBOHg5ank3Wks3QmpfUERiemhUa0RmOUZBM0xN?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T15:12:25.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1x6nqwv",
+      "title": "تعرض منزل لاعب تشيلسي للسطو وسرقة مجوهرات وساعة",
+      "summary": "تعرض منزل لاعب تشيلسي للسطو وسرقة مجوهرات وساعة &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBKYkZ1QjVRem9EVVpuSWh1c2l1b1lDaTRhRmJWQ2FzOG83ak1EZGtMMGY2VmJCQU96Q1NqZzZmYWlCNHYzM19N?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T15:02:45.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1mfmjbd",
+      "title": "كتاب جديد للدكتور خالد الميمان يستشرف مستقبل التعليم التطبيقي",
+      "summary": "صدر للأستاذ الدكتور خالد بن عبدالرحمن الميمان، أستاذ الذكاء الاصطناعي بجامعة القصيم، كتاب عن التعليم التطبيقي يتزامن مع معرض الرياض الدولي للكتاب 2026. ويستعرض تجارب 15 دولة وعشرات الجامعات، ويقدم توصيات لتطوير التعليم وتعزيز جاهزية الخريجين لسوق العمل في ضوء رؤية المملكة 2030.",
+      "url": "https://sabq.org/article/a1QVrnx",
+      "source": {
+        "id": "sabq",
+        "name": "صحيفة سبق",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T15:00:00.000Z",
+      "image": "https://media.sabq.org/news/2026/12/a067f5b2-d58a-4a4d-9e93-077a2b6302f4/w1024.webp",
+      "tags": [
+        "ثقافة"
+      ],
+      "lang": "ar",
+      "category": "culture",
+      "alsoBy": []
+    },
+    {
+      "id": "azuntb9",
+      "title": "نائب أمير جازان يطّلع على مبادرة تمكين ملاك أصول التراث العمرانية",
+      "summary": "نائب أمير جازان يطّلع على مبادرة تمكين ملاك أصول التراث العمرانية &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1lRHJJa0lmbWVZaExSYjI4cVlzckVpWklkNGFRX2RuRFh1Rm1uUjB1RjAyM01YZjRkNmZJTFpORUNucEwydFRV?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T14:56:55.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "culture",
+      "alsoBy": []
+    },
+    {
+      "id": "a9s19li",
+      "title": "نقاط البيع في المملكة تسجل 240 مليون عملية بقيمة 12.9 مليار ريال في أسبوع",
+      "summary": "بلغت قيمة عمليات نقاط البيع في السعودية 12.88 مليار ريال خلال الفترة من 13 إلى 19 ديسمبر 2026، مقابل 13.92 مليار ريال في الفترة السابقة، وفق نشرة البنك المركزي السعودي. وسُجلت نحو 240 مليون عملية، منها 82.91 مليون عملية في الرياض.",
+      "url": "https://sabq.org/article/yx7ddlj",
+      "source": {
+        "id": "sabq",
+        "name": "صحيفة سبق",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T14:54:47.000Z",
+      "image": "https://media.sabq.org/news/2026/12/215d21ae-1442-42cc-99ee-d49fe59ee9e5/w1479.webp",
+      "tags": [
+        "أعمال"
+      ],
+      "lang": "ar",
+      "category": "economy",
+      "alsoBy": []
+    },
+    {
+      "id": "a7vyzg9",
+      "title": "لجنة فلسطين بالبرلمان العربي تقرّ خطة تحرك دولية لعام 2027",
+      "summary": "لجنة فلسطين بالبرلمان العربي تقرّ خطة تحرك دولية لعام 2027 &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1RNVk0dExRZ0duYlR3Nnp3ZncwbHU1dDl4NmxYeHpCODY1X0g3NWRRbEhzYjNjVlNFdkxOSmZ3Q016ZHoyX3ZV?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T14:54:22.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "axved6a",
+      "title": "461 لاعبًا يزينون ختام موسم الكاراتيه",
+      "summary": "تنطلق غدًا في صالة القادسية بالخبر منافسات بطولة كأس وزير الرياضة للأندية للكاراتيه بمشاركة 461 لاعبًا يمثلون 36 ناديًا في الكاتا والقتال الجماعي",
+      "url": "https://www.alwatan.com.sa/article/461-%D9%84%D8%A7%D8%B9%D8%A8%D8%A7-%D9%8A%D8%B2%D9%8A%D9%86%D9%88%D9%86-%D8%AE%D8%AA%D8%A7%D9%85-%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D9%83%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A%D9%87",
+      "source": {
+        "id": "al-watan",
+        "name": "Al-Watan",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 6
+      },
+      "publishedAt": "2026-12-23T14:42:08.000Z",
+      "image": "https://media.alwatan.com.sa/uploads/2026/12/1798036734387-550100372.jpg",
+      "tags": [
+        "رياضة"
+      ],
+      "lang": "ar",
+      "category": "sports",
+      "alsoBy": []
+    },
+    {
+      "id": "a10xm40k",
+      "title": "أمير حائل يستقبل أمين المنطقة بمناسبة حصول الأمانة على آيزو 9001",
+      "summary": "حصلت أمانة منطقة حائل على شهادة الآيزو 9001 لنظام إدارة الجودة، وشهادات تخصصية في إدارة المعرفة ورضا المستفيدين ومعالجة الشكاوى والحوكمة وإدارة المخاطر. واستقبل أمير المنطقة الأمير عبدالعزيز بن سعد، أمين المنطقة المهندس سلطان الزايدي، منوهاً بجهود رفع كفاءة الأداء وتحسين الخدمات البلدية.",
+      "url": "https://sabq.org/article/l958mox",
+      "source": {
+        "id": "sabq",
+        "name": "صحيفة سبق",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T14:40:00.000Z",
+      "image": "https://media.sabq.org/news/2026/12/f49c4069-03d8-41ee-8ef2-89cc673cf118/w1600.webp",
+      "tags": [
+        "محليات"
+      ],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "atnvybr",
+      "title": "أنعام القابضة توقع اتفاقية ملزمة للاستحواذ على 51% من مسار العلا التجارية مقابل إصدار أسهم - Argaam",
+      "summary": "أنعام القابضة توقع اتفاقية ملزمة للاستحواذ على 51% من مسار العلا التجارية مقابل إصدار أسهم &nbsp;&nbsp; Argaam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEdjRTdUtnNXVNeGxjdnd0OXhvVFZEWWVpNXhvdHNOeUt2clhPd2pxNEVGci1RMDFMdjlNWVZsbnNBZWU3UzRfN0RSaUFhLTJuUnRQUjhqWE5kc19VYmN1QWVxQk5fZWZTZ2c?oc=5",
+      "source": {
+        "id": "argaam",
+        "name": "أرقام",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T14:36:24.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "asnwsza",
+      "title": "Eastern Province removes 47 traffic signals to improve road safety and traffic flow",
+      "summary": "DAMMAM — The Eastern Province Municipality has removed 47 traffic signals at various locations, replacing them with U-turns and alternative engineering solutions.Municipality spokesperson Faisal bin Saeed Al-Zahrani said indicators from the region’s Traffic Safety Committee showed that the traffic fatality rate had declined to 7.68 deaths per 100,000 people by the end of 2025.He attributed the…",
+      "url": "https://saudigazette.com.sa/article/667177/saudi-arabia/eastern-province-removes-47-traffic-signals-to-improve-traffic-flow",
+      "source": {
+        "id": "saudi-gazette",
+        "name": "Saudi Gazette",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T14:32:28.000Z",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/23/2814277.webp",
+      "tags": [
+        "SAUDI ARABIA"
+      ],
+      "lang": "en",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1iyhk80",
+      "title": "«سبل» يصدر طابعاً تذكارياً بمناسبة مئوية البريد السعودي",
+      "summary": "أصدر البريد السعودي «سبل» طابعاً بريدياً تذكارياً من فئة 3 ريالات بمناسبة مرور 100 عام على تأسيسه عام 1926. ويجمع تصميم الطابع بين ملامح الماضي والحاضر، مبرزاً تطور وسائل النقل والتوصيل، ومسيرة البريد في ربط مناطق المملكة بالعالم.",
+      "url": "https://sabq.org/article/us0qbls",
+      "source": {
+        "id": "sabq",
+        "name": "صحيفة سبق",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T14:28:59.000Z",
+      "image": "https://media.sabq.org/news/2026/12/a2a4902b-81ce-4939-9580-8b6553ec8d11/w1416.webp",
+      "tags": [
+        "محليات"
+      ],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "ataqbth",
+      "title": "ولي العهد ورئيسة الجهاز الرئاسي الأوزبكي يبحثان تطوير العلاقات الثنائية",
+      "summary": "استقبل ولي العهد رئيس مجلس الوزراء الأمير محمد بن سلمان في الرياض رئيسة الجهاز الرئاسي في أوزبكستان سعيدة ميرضيائيف، وبحثا تطوير العلاقات الثنائية في مختلف المجالات.",
+      "url": "https://www.alwatan.com.sa/article/%D9%88%D9%84%D9%8A-%D8%A7%D9%84%D8%B9%D9%87%D8%AF-%D9%88%D8%B1%D8%A6%D9%8A%D8%B3%D8%A9-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%B2-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A-%D8%A7%D9%84%D8%A3%D9%88%D8%B2%D8%A8%D9%83%D9%8A-%D9%8A%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1",
+      "source": {
+        "id": "al-watan",
+        "name": "Al-Watan",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 6
+      },
+      "publishedAt": "2026-12-23T14:28:59.000Z",
+      "image": "https://media.alwatan.com.sa/uploads/2026/12/1798036086335-977787605.jpeg",
+      "tags": [
+        "سياسة"
+      ],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "aek6pto",
+      "title": "Saudi Arabia allocates over SR224 million in new budget support for Yemen",
+      "summary": "RIYADH — Saudi Arabia, through the Saudi Development and Reconstruction Program for Yemen (SDRPY), has extended a fresh budgetary support package exceeding SR224 million to Yemen, reaffirming the Kingdom’s continued commitment to supporting the country’s economic stability. The latest allocation is earmarked to cover salary payments. The contribution, which is in line with the directives of the…",
+      "url": "https://saudigazette.com.sa/article/667176/saudi-arabia/saudi-arabia-allocates-over-sr224-million-in-new-budget-support-for-yemen",
+      "source": {
+        "id": "saudi-gazette",
+        "name": "Saudi Gazette",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T14:28:41.000Z",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/23/2814270.webp",
+      "tags": [
+        "SAUDI ARABIA"
+      ],
+      "lang": "en",
+      "category": "economy",
+      "alsoBy": [
+        "Asharq Al-Awsat"
+      ]
+    },
+    {
+      "id": "aelin2i",
+      "title": "Saudi Arabia Overhauls Banking Product Governance to Strengthen Sector Stability",
+      "summary": "",
+      "url": "https://english.aawsat.com/node/5356042",
+      "source": {
+        "id": "asharq-al-awsat",
+        "name": "Asharq Al-Awsat",
+        "verified": true,
+        "saudiOnly": false,
+        "priority": 3
+      },
+      "publishedAt": "2026-12-23T14:18:28.000Z",
+      "image": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1922542_0.jpeg.webp?VersionId=z9bb4DmKFyPjIhhi1D6hltIDtwckLSvk",
+      "tags": [
+        "BUSINESS"
+      ],
+      "lang": "en",
+      "category": "economy",
+      "alsoBy": []
+    },
+    {
+      "id": "a5k9p4q",
+      "title": "بيئي / الهليون في نجران.. تجربة واعدة لتنويع المحاصيل الزراعية - وكالة الأنباء السعودية",
+      "summary": "بيئي / الهليون في نجران.. تجربة واعدة لتنويع المحاصيل الزراعية &nbsp;&nbsp; وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBKS0d6OEQwMEpENk5QcGFXeFBGWWs4Wkd6Zl90SlB5VlBzYzBnMU05a1owMEZPQlgxRE9Hc1FXTUxXR290ZWc?oc=5",
+      "source": {
+        "id": "spa-ar",
+        "name": "وكالة الأنباء السعودية (واس)",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 1
+      },
+      "publishedAt": "2026-12-23T14:14:40.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1q9xfsb",
+      "title": "أمير تبوك يدشّن مهرجان الصناعات التحويلية للمنتجات الزراعية بالمنطقة",
+      "summary": "دشّن أمير منطقة تبوك الأمير فهد بن سلطان بن عبدالعزيز، اليوم، مهرجان الصناعات التحويلية للمنتجات الزراعية وملتقى نماء الشمال الغربي، بمدينة تبوك. ويستعرض المهرجان المنتجات المحلية وفرص الاستثمار الزراعي، فيما يناقش الملتقى التمويل والتعاون الزراعي وتمكين المزارعين.",
+      "url": "https://sabq.org/article/mDrtWzm",
+      "source": {
+        "id": "sabq",
+        "name": "صحيفة سبق",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T14:00:00.000Z",
+      "image": "https://media.sabq.org/news/2026/12/5b02d44a-51bd-4167-b8e8-0b9b026da8ef/w1600.webp",
+      "tags": [
+        "محليات"
+      ],
+      "lang": "ar",
+      "category": "culture",
+      "alsoBy": [
+        "جريدة الرياض"
+      ]
+    },
+    {
+      "id": "acmdeye",
+      "title": "\"ساما\" يُصدر \"إطار حوكمة المنتجات والخدمات البنكية\" المحدّث",
+      "summary": "\"ساما\" يُصدر \"إطار حوكمة المنتجات والخدمات البنكية\" المحدّث &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xOFlvSFpqdktBNDUxTkJ0YUJVaWFvVE1hUWU5ekN0Y2ozRmdoV243Q0dkQ1Z5X2xHdjVuRkg4TEVvYjNvMDF3?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T13:51:19.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1g189v5",
+      "title": "نموذج يرصد المخاطر الاتصالية مبكرًا",
+      "summary": "خالد القحطاني يعرض نموذج المرونة الاتصالية الموحّد لتوظيف الذكاء الاصطناعي في الإنذار المبكر وتحليل المشاعر ودعم القرار بالقطاع الحكومي السعودي",
+      "url": "https://www.alwatan.com.sa/article/%D8%A8%D8%A7%D8%AD%D8%AB-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%8A%D9%82%D8%AA%D8%B1%D8%AD-%D9%86%D9%85%D9%88%D8%B0%D8%AC%D8%A7-%D8%B0%D9%83%D9%8A%D8%A7-%D9%84%D8%A7%D8%B3%D8%AA%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D9%8A%D8%A9",
+      "source": {
+        "id": "al-watan",
+        "name": "Al-Watan",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 6
+      },
+      "publishedAt": "2026-12-23T13:47:21.000Z",
+      "image": "https://media.alwatan.com.sa/uploads/2026/12/1798031557523-945851952.jpeg",
+      "tags": [
+        "ألعاب وتقنية"
+      ],
+      "lang": "ar",
+      "category": "tech",
+      "alsoBy": []
+    },
+    {
+      "id": "a124p9yp",
+      "title": "بدء المرحلة الثانية من بيع 330 قطعة سكنية في مخطط السعيد شمال جدة",
+      "summary": "أعلنت أمانة محافظة جدة وشركة جدة للتنمية والتطوير العمراني بدء المرحلة الثانية لبيع الأراضي السكنية في مخطط السعيد بحي الرحمانية شمال جدة. ويضم المخطط 330 قطعة مطورة، فيما يُجرى البيع إلكترونياً عبر منصة سديل بنظام الأظرف المغلقة الرقمية.",
+      "url": "https://sabq.org/article/t3wevgs",
+      "source": {
+        "id": "sabq",
+        "name": "صحيفة سبق",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T13:40:53.000Z",
+      "image": "https://media.sabq.org/news/2026/12/a57cc72c-0a8e-43ce-8544-42430fc2dc50/w400.webp",
+      "tags": [
+        "محليات"
+      ],
+      "lang": "ar",
+      "category": "tech",
+      "alsoBy": []
+    },
+    {
+      "id": "a1yrjo6a",
+      "title": "الأندلس العقارية: شركة تابعة تشتري أراضي في الرياض بقيمة 167.5 مليون ريال - Argaam",
+      "summary": "الأندلس العقارية: شركة تابعة تشتري أراضي في الرياض بقيمة 167.5 مليون ريال &nbsp;&nbsp; Argaam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16QWFtQ0F6aGU0Q05fNkk3TmdnMnhObUxpWmVaLWQwMWFlRU5remJOaHhaWFZEdnR4b3VpdVVNQXlHZ2FnbEdBV3g0SWpfQ2hNeFh1VVkxRGphMlZvc2Q5QmNyeEVqaUY1MGc?oc=5",
+      "source": {
+        "id": "argaam",
+        "name": "أرقام",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T13:32:33.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "economy",
+      "alsoBy": []
+    },
+    {
+      "id": "a15s8xjl",
+      "title": "Crown Prince receives high-ranking Uzbek official in Riyadh",
+      "summary": "RIYADH — Crown Prince and Prime Minister Mohammed bin Salman received Saida Mirziyoyeva, head of the Administration of Uzbekistan President, in Riyadh on Wednesday.The leaders discussed bilateral relations between the two countries and ways to further strengthen them across various fields. Minister of Energy and Minister of Industry and Mineral Resources Prince Abdulaziz bin Salman, Minister of…",
+      "url": "https://saudigazette.com.sa/article/667175/saudi-arabia/crown-prince-receives-high-ranking-uzbek-official-in-riyadh",
+      "source": {
+        "id": "saudi-gazette",
+        "name": "Saudi Gazette",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T13:32:22.000Z",
+      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/23/2814244.webp",
+      "tags": [
+        "SAUDI ARABIA"
+      ],
+      "lang": "en",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a87ibm8",
+      "title": "Saudi Crown Prince Holds Talks with Head of Uzbekistan President's Administration",
+      "summary": "",
+      "url": "https://english.aawsat.com/node/5356013",
+      "source": {
+        "id": "asharq-al-awsat",
+        "name": "Asharq Al-Awsat",
+        "verified": true,
+        "saudiOnly": false,
+        "priority": 3
+      },
+      "publishedAt": "2026-12-23T13:21:19.000Z",
+      "image": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1922441_0.png.webp?VersionId=B6YdwQkimo3nO9fql65GmvMmvfIxijT8",
+      "tags": [
+        "GULF"
+      ],
+      "lang": "en",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1nyh4rg",
+      "title": "أمير الرياض يرعى حفل تكريم المدارس الفائزة بجوائز التميز المدرسي لعام 2026",
+      "summary": "أمير الرياض يرعى حفل تكريم المدارس الفائزة بجوائز التميز المدرسي لعام 2026 &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5UcV9PcUtZNFlDSnBJMUVWTC1sRUZ3d2JQMDNJOEVTMVlCejVmNGZEM0hQbERteHdLOFZSX0o0QkhKVlRrNnk4?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T13:11:53.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "aw7vjh1",
+      "title": "أمير حائل يرأس الجلسة الختامية للدورة الثامنة لمجلس المنطقة بقاعة أجا",
+      "summary": "أمير حائل يرأس الجلسة الختامية للدورة الثامنة لمجلس المنطقة بقاعة أجا &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1rbXdqdnRfcXcycnhSbHhKbnNLczZ1S0VndkNMbURpVlJrdDg4RmpLaVJfRDJjN3QyR181cE5IR0tZMXlvMUZj?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T13:01:53.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1yu76it",
+      "title": "Saudi Arabia provides over $59.6 mln in fresh budget support to Yemen - Al Arabiya English",
+      "summary": "Saudi Arabia provides over $59.6 mln in fresh budget support to Yemen &nbsp;&nbsp; Al Arabiya English",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQTZoSndtM0c2UTNOMlRSZHhLMDU4eXNlYTVkdUxXUktwdmxjREFDNXROSnUwcTExcjh1eWVnMFA0N2tWUEx1THpQOTMwYkdyWnZ5TlpPb2o0MWxjOHpMSC01MFBZZkdZT1lFelFvSVhsYVRjR1kweldjbmdaZ2hNUDJxclBQanlLVHVmZERqc0RPQUlrZkQwbFZqU25jQng1UXBwNXhXMDBiTnlEcnduc3YzQnFZR09DOHlXUW9kLWQ5VU3SAcgBQVVfeXFMTzZtUFFURERMb2JCWmpTTVdlaXd5LTFXYUdJaTNxQWY3djNpeWhHRWh4R0tINXZDclBJaVlOTGNZOFFRYWU3Mlk5Y1dTQmR6SVRPa3IzSWlBUGVQYTZGTEp3S2J5OGpHUGFQZWVCMk1UMTVfV1VWWktBLVFGbnZIcG9ISWgtaHAtWDU1cW9VRHc4NzhKdnBUbUR1Y0REa2JPZGJWSWFuT0g5cENua0lNbFo1c0pvQllFNWwtTC13UFlCNFZDeFBtckw?oc=5",
+      "source": {
+        "id": "al-arabiya-ksa",
+        "name": "Al Arabiya",
+        "verified": true,
+        "saudiOnly": false,
+        "priority": 4
+      },
+      "publishedAt": "2026-12-23T13:00:00.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "en",
+      "category": "economy",
+      "alsoBy": []
+    },
+    {
+      "id": "adbmqci",
+      "title": "Saudi Crown Prince meets Uzbekistan’s presidential administration chief in Riyadh - Al Arabiya English",
+      "summary": "Saudi Crown Prince meets Uzbekistan’s presidential administration chief in Riyadh &nbsp;&nbsp; Al Arabiya English",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS2c2YnU1bWYzZzk4eXpLcE5Lb012RjNKcXN1NTdfSUl2VGE0OWZWdXVEWDlSdWw3QjYteUd3dFhxNXJVankxSmwtZVdzN1lmVWVtOXFUQlpTTTI2T043UlI4QVhZYTdBZGxsT3d2X01ZNHQ3Z19BdndyTFptR2Y2NjJ4c2ZGalI4cnVWZXplcjZ1Z0ZQRzVNbzV4bEpIaVBsUzdBNWFBSE51MmJBRDZPcDA1TDl1cV8yQXJOZktlbFVXRnJJcjRMMUVrYXBLek1sUnNkQmc3a9IB3AFBVV95cUxQQmRWYkRPUFdRR0cxR2ZvTXY0M2dKaF9ndjdkcG1YZDNjS3E1MEkwMlpoU1BYMDdmUmhzYTFHbGxlak5rV0FqVkZlSTJ3OVhPd20yXzZFVWR4bXI1T2VnUC15V2xkY1RGTVNiV2RaOThQU2JOeldMd2RKUzJ5TnloWW5yRXhYOU9FdmhRa3F1MTducUtENzg3aU9XckdfMlBXbkQtMVJKVlVHQmxwaDR6U21IelM3RndTSlV5c1VKdFZUbW1YazVSN016Vm1sTDdrZXlpS3ZiQlFtTzNJ?oc=5",
+      "source": {
+        "id": "al-arabiya-ksa",
+        "name": "Al Arabiya",
+        "verified": true,
+        "saudiOnly": false,
+        "priority": 4
+      },
+      "publishedAt": "2026-12-23T12:49:00.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "en",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "atbwxyz",
+      "title": "إدارة الغذاء والدواء الأمريكية توافق على قليموي ® (Glemway) من نوفو، أول علاج لإنقاص الوزن",
+      "summary": "إدارة الغذاء والدواء الأمريكية توافق على قليموي ® (Glemway) من نوفو، أول علاج لإنقاص الوزن &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB2VDkxcTkyZ1JoaURJUHJEYkZNeUtrc3BVak5LWUJWeGZUc2ZPTWNRQ0U0QWx1NzhzNmJrMmMwRVN5Z1hOY1VZ?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T12:20:53.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1ez5l8b",
+      "title": "سياسي / سمو ولي العهد يستقبل رئيسة الجهاز الرئاسي في جمهورية أوزبكستان - وكالة الأنباء السعودية",
+      "summary": "سياسي / سمو ولي العهد يستقبل رئيسة الجهاز الرئاسي في جمهورية أوزبكستان &nbsp;&nbsp; وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5sTGk5SkNmVFR5NDhQakxrN1cwR1d0SjJDN0ZpbllJX3p4eWV4OG5nSWNNZlMtVFlPUEg3OG5Qc1MxLUNSaEE?oc=5",
+      "source": {
+        "id": "spa-ar",
+        "name": "وكالة الأنباء السعودية (واس)",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 1
+      },
+      "publishedAt": "2026-12-23T12:08:03.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": [
+        "جريدة الرياض"
+      ]
+    },
+    {
+      "id": "a3d3gbe",
+      "title": "\"ستايت ستريت\" تركز على إدارة الثروات في السعودية لدعم توسعاتها - الاقتصادية",
+      "summary": "\"ستايت ستريت\" تركز على إدارة الثروات في السعودية لدعم توسعاتها &nbsp;&nbsp; الاقتصادية",
+      "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxNeklFcUc2OENteE1iUWlPVGVneUhxZGhOUHNWbmxmNW5SOC1VOV9ZcC01M1lHcVc5aGhYQVhGd044Z1FtZ2VBZmk1T2twaGpKTlpwbzFDX2NqUDhZZENoMmpxS1dWbm94cTA3TWVGMTJSNG1OcHJTWV9paWRuOVVhclZiNUhUdTFJalhzdzB1dWlLTzhZQWIyWXNsalhTdFlEdFRNNFJJNWk5TFRnQjlMRUVIWVdzY2szMk93dFBDbU05U2hFSno4M01NUERCQUpEOW9DTXp2TzBmR2xxYjE0VDc4eGJ3aEY1dTFDRlFWRU0yX3d6a0F5QWd0VnA4dlN6OG1WVjYyZmNCWl91WG93NzlDRnlxZ1lxV2ZBZ1U1dVVrM1VUUzZEWGp5bzFmbjV5anc5TXZtTWxVYWNLV21mYXRBdUlEZ1dPUkdGcl93VUtDejhzZlhYWXJERjNnaVMtb0ZCLWhscXdaVnFWdjdESmJfeW43NUpsajFXMk5ORDBlMXFtN2diRXYwUFNHMzJOSm1ubG5ybmFCSzkzVU8ycUlzUG1PRDZfeDNJWkE3clI0aklSRUdGalNPd1ZnRzJrNmFPRy1hTnBLQTZIc1kzMVhyUGFCekthSm43UlhBdmJTRzRtWEFneU9aRmhvb3hJWmM2dnR2WG9uMWZ5ZDRlNk1td3VsYnhFOC1zdVZDWDA2ZGYtNHpUV2pXZVlEb2d3VWc?oc=5",
+      "source": {
+        "id": "al-eqtisadiah",
+        "name": "Al Eqtisadiah",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 7
+      },
+      "publishedAt": "2026-12-23T12:00:54.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1tvw48o",
+      "title": "جبال القهر.. وعورة الاسم وسحر المكان",
+      "summary": "جبال القهر بمحافظة الريث شمال شرق جازان ترتفع 2041 مترًا وتضم هياكل أثرية يُقدر عمرها بأكثر من 3 آلاف عام ووادي لجب الممتد 11 كيلومترًا",
+      "url": "https://www.alwatan.com.sa/article/%D8%AC%D8%A8%D8%A7%D9%84-%D8%A7%D9%84%D9%82%D9%87%D8%B1-%D8%AD%D9%8A%D9%86-%D8%AA%D8%B9%D8%A7%D9%86%D9%82-%D8%AC%D8%A7%D8%B2%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D8%A8",
+      "source": {
+        "id": "al-watan",
+        "name": "Al-Watan",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 6
+      },
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "image": "https://media.alwatan.com.sa/uploads/2026/12/1797783772637-96020028.jpg",
+      "tags": [
+        "محليات"
+      ],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1bq5jlc",
+      "title": "107 موانئ تعزز خارطة الصيد البحري",
+      "summary": "موانئ الصيد في المملكة بلغت 107 موانئ توزعت على 6 مناطق إدارية، تصدرتها مكة المكرمة بـ34 ميناءً تمثل 31.78% من الإجمالي.",
+      "url": "https://www.alwatan.com.sa/article/%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%81%D8%A6-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D8%AF%D9%8A%D9%86-%D9%88%D8%AA%D8%B9%D8%B2%D8%B2-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A",
+      "source": {
+        "id": "al-watan",
+        "name": "Al-Watan",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 6
+      },
+      "publishedAt": "2026-12-23T12:00:00.000Z",
+      "image": "https://media.alwatan.com.sa/uploads/2026/12/1797963914467-224341952.jpg",
+      "tags": [
+        "محليات"
+      ],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "aauthgw",
+      "title": "وزير الدفاع السعودي يبحث مع رئيس الوزراء اليوناني تطورات الأوضاع الإقليمية والدولية - الاقتصادية",
+      "summary": "وزير الدفاع السعودي يبحث مع رئيس الوزراء اليوناني تطورات الأوضاع الإقليمية والدولية &nbsp;&nbsp; الاقتصادية",
+      "url": "https://news.google.com/rss/articles/CBMizAVBVV95cUxOWlZwMWhPVmRrS0dqUVRvbHgtMkNiOU9Ja1ZHSF80Rl9kbFA1bVYyNzBTNnpSRkhDVnZQWEQzeXlvTzNxUXRZRENCTDkzNVdabVlYZ3BPcUE1SEU5LXZHemJDR2x1aGE2cC1TZzA3MnpHRU1odDh2RzFfN1NjcXRlU1BDekdwT0pDcGU0SjUzWmUya2JSZXluZFgyc2NlZzhSa1pYUElrSlI0dlN1UHlSSTFHQ1c2ejQ3dFlUd1pHVk9YaWs4SnlESkNXS2JZYlVUNWxfR2VwczBDc0hWbTlaOG9RMThzaGlPdHF1VUVGc0J5RjJyZUNFZ2pwcWlBbC1tc01hOEE5TG5FMnVGTnFldExQR0dQZGxXaG9wWkt1cHdPbVlJa2kxZU9CUjBoU0ZnN00wR2xGVHppX2RPUG1oZlpQOEZUTnMwM3YydUsxdXo1aElHaWZweTdyWmlycnpzM0lTOEZNNENuZVZwM2p6X1hvRDYxUjVmazlUUVFMVmhNNTFqWGNrWTdKbkR5QUNud0loSTM2Z2hQM3ctcVFFVkdTS01TbzZocWJiUVEyZ0gxU0JGT1B5UW5WaGkxQWhoaHRleDlKMmEzbV9SeEdWc3VNZzI5SnVKQ2lydXBmTFRzazZRQlBYOGdzM3ZpVjFYSmttTDc3U0tPYU9BYjVzYWd4cDdVaVBqZkJMY04weHd3Y3dtSXhxR3ZFTjNrN1lwM0tUVlhIaXYxTUMtZFpmSHgxUnIzclh5Y1dnMWlMQllsN2dqSnZNa0hKNzdRQ1BFNnNnaDM3MVhEZEYzSm5OVlpOMlFSYTRaNzkwVWphbG15UjBLajdibExDWF9WVExQM1djVC1NdHIyTXRKWk1XUGFxazJKX0luSFRMSExfTDFBNS1mOVc2RnBmZXVjREkxRmVhcVhRMmRQMk1UX0lmakRaR1h6VUNuaHk0Rw?oc=5",
+      "source": {
+        "id": "al-eqtisadiah",
+        "name": "Al Eqtisadiah",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 7
+      },
+      "publishedAt": "2026-12-23T11:55:52.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a39rae3",
+      "title": "أسهم أوروبا ترتفع للجلسة الرابعة على التوالي وتقترب من ذروة أسبوعين - الاقتصادية",
+      "summary": "أسهم أوروبا ترتفع للجلسة الرابعة على التوالي وتقترب من ذروة أسبوعين &nbsp;&nbsp; الاقتصادية",
+      "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxPeExrc2ljT2NEYnRWVjU3MnFUWEdWTjFmN3lXLVkySk9pZ0hkelFIZ3g0RjRzN3RzQ1FPYUtSMlo5akZ6MllnUHpuaW9vWHRFMjZYaEFha2haUHhTNlNnMnRCcExlaEcxdGZEQW5kMnpfR25INXQwOEtNTTdRLTRYMUVoZVBIcVZ0ZkZQeEliZzZONGJXZ2xwbHlrVTBXbkVRZlFkWjBGcTNLQ1NveEN2U3R3NlNVdFhIdVdSbjhHeGdEdlMwSGdxc3JXWEtnZ1ctTWpROTFNUnFCNTJ4WVFOSDQyQXVpZDJGYUFUUWNBVkU4c0hvNWZPVWd4VktPNW5VVTBVTU1kaVd6Z0FTQ3JPeU9BTGRFOC1EOGJiZzI4YW9NTE9pWXM0YkZuWGxPTG9mbUgxS0ZEZjdaMWtMcVZ0WGFuZDJMQkhfeEdycHFYZDY3VElybG5FMVc5Mkp3LVBOR3F5SXFjVjdLSjdVbjEzWVUzYzFnWmlUSzd2WVJZeU9kVEVmVjZXTmNFdFl4b3ZNYkRGVlhaYlNMdHN2THBOY0trazdHVGt4NEhMZlVJcjE2M29DMTFvbDNhLWxrNXRQeXgzV3BndXI0eWd5dW8zdHU4ZTBvOHJDWUpSdzZIVGg1MEVIMTNJOTdPeEJhT2tMeUlRSjJEN2RybDJGREl4cVZVeG9NU0VfZ0kyTDlya21QbXptdFFJQVh0TVpxS2xtWW1GajVVY3gxSFBicllEdmpNczZKZmZua3lCTUhkR1JtX2Vzd1JBbF9IZE9rLXRqSzhN?oc=5",
+      "source": {
+        "id": "al-eqtisadiah",
+        "name": "Al Eqtisadiah",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 7
+      },
+      "publishedAt": "2026-12-23T11:55:52.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "avs0dqa",
+      "title": "مصدر: تحالفان سعوديان ضمن المتنافسين على شراء نادي الرياض - الاقتصادية",
+      "summary": "مصدر: تحالفان سعوديان ضمن المتنافسين على شراء نادي الرياض &nbsp;&nbsp; الاقتصادية",
+      "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxNNENfZDZyU19ISjBfRFd1Snd6OE94MzZaOVoyeWQ4N1M0bTJtWjRvU3A0RlpBcmRuNWkwUVphX01UOWxCSzBFWFo1aGtRaGpVQTNIbUxrbUdGZVoyUEI1ekhobGNyaGZRdlU2Ml9kLVZQRmlRUnBjbnZyeXRjRERJZC1SSFgtRm16b3pLWVpHQ3prYk9hdGZtWHlGZzByVElCU2NwZmYxWlAyYWhUdVFRNnFHbHBlMjBocnJZRkM2TlNpZndpUVBiblZwVFVpZTdoQ1RxbXVQS0tOcmloaEx1TTlidlN5VmVOVVVfZ0lQM2dWa1FLTDdCdUtYMWh3R1E4RGVKOHExcEZqOUliWmFPNFBGVnIwUER3NU9sLUUyOG5CNlVyd1VNLWZHTEd2ZnktRnl5OWthN0oxQUJJaGtkOVRLUkFaTmdPNEM3anlZSUZWeFFDd082RDktQm50dnJDcW5td1hreENucGUxZVFtZ3p6TkZuWHhyTWNaelFwOExxWmNtS2RnN1FnV09hV1c4THV5eVNYTU1FOUJwYlBDdnoyU2t6RjdiUUZicDAxcUhqNGZDbDhjZVRnLTlUQUJTckZiVGtsak16bHVOeUNaazZKNWU5bS1uT0dnUjd1RGFRYUpwaFdPQUNtc2NkVWJPcEFxT25PTkQxdkNJSWtCUXFkLTRUWDRF?oc=5",
+      "source": {
+        "id": "al-eqtisadiah",
+        "name": "Al Eqtisadiah",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 7
+      },
+      "publishedAt": "2026-12-23T11:55:52.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1l3n793",
+      "title": "جامعة الإمام عبدالرحمن تعزز حضورها الدولي بعضوية مبادرة التأثير الأكاديمي للأمم المتحدة (UNAI)",
+      "summary": "جامعة الإمام عبدالرحمن تعزز حضورها الدولي بعضوية مبادرة التأثير الأكاديمي للأمم المتحدة (UNAI) &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5DUlh5VnlXQXdtMWR5d0pHS0tPVk9xMHlVaml6V21OVmloLTNRWlN4eDZacE5zdnQ2OS01MlUxbFhpTXMxTHo0?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T11:52:19.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1axgll8",
+      "title": "أمانة الشرقية تحصد تكريم جمعية التطوع لشراكتها في دعم العمل التطوعي",
+      "summary": "أمانة الشرقية تحصد تكريم جمعية التطوع لشراكتها في دعم العمل التطوعي &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE91ejFqSnZ1NEF5ZDNJX0lxWkJVSkJzSmdPT0VxTkY5QTR2YjhiR2VVX3duVE5WbU90ajlaU3VHQ1g1M3lEVVpz?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T11:52:19.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "aj8qdv1",
+      "title": "جمعية \"بناء\" تُتوَّج بذهبية الابتكار وفضية أفضل مركز اتصال حكومي",
+      "summary": "جمعية \"بناء\" تُتوَّج بذهبية الابتكار وفضية أفضل مركز اتصال حكومي &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5RS0NtWXdyTXpQeU1xRTFjcWRvV2pfcmV4dDlyZmhHa2J4SlFUdjc0U1R4dDFtM25pMW80T3BmQ29CMVEyajNN?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T11:52:19.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a54mcba",
+      "title": "الخريِّف تُعلن ترسية عقد مع أمانة جدة بقيمة 89.4 مليون ريال - Argaam",
+      "summary": "الخريِّف تُعلن ترسية عقد مع أمانة جدة بقيمة 89.4 مليون ريال &nbsp;&nbsp; Argaam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ETk51bjQ1ek1CMmszSzliMER4WjhGMmJ4QV83MUhmLWRnbDRVaFp6anhzd3JudXkyWXpyckZLbHNMOXczc1hLcmFablpOZWJJN3hjNGpnbjlwWWE2QzR6MEJLSGlIVGRlZlE?oc=5",
+      "source": {
+        "id": "argaam",
+        "name": "أرقام",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T11:51:59.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "economy",
+      "alsoBy": []
+    },
+    {
+      "id": "a18m62nc",
+      "title": "\"بوابة الترفيه\" تستقطب 242 ألف مستخدم و4.3 مليون زيارة في 2026 - الاقتصادية",
+      "summary": "\"بوابة الترفيه\" تستقطب 242 ألف مستخدم و4.3 مليون زيارة في 2026 &nbsp;&nbsp; الاقتصادية",
+      "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxQcXlPU280VzlPbDlsT21HU3JGTXBUcmVFQ2M0RF9xQ3d3Nnk4bGt6TmdrbjMtSFBuSkdtY3Rwa2dtdWRCTEJBQnlSZG9TSFc1VTdvb0RnRURSdVpFWWhmUzAwQXBGTC1rZE9rRjBweE9iaFlqMi1YT1oxd1JMSnJFNVFhUlNWWU1QNlZneXNIMmpXNmY1RUNINHJYSk0zR3gtVDVfbllwNU5sb3FEN2ZzWXhHby1JRjhrR3JDa0JENzZ5V25NeC1TM1ZLanJYVzg0SF9OU2RsbERjVVJhNzhhNWhQVTVXTEtubHBFRlJzazhnam95NWZDX3JXLWtZRnd1MS1vcThoeVN5RGgzVmVsMDVxVW1ZWW94N0VWRnA2d3lBQnA3bVI2S2Y3V1NHZUsxRkNCbXZCbHpOcVAwc05UaUp2SmM3VmxqVXluY1QzZS1HbFU1T1dmNUVIemloYkZYaEFINzBKUHhIZEVZd0dub1BqMENZaUVfQXNDbjdCMkZZcTRXanBBbEFnLVp5Q1R2OXV1MENiaERWbnhvZ0pSTmRzeDJ5VFBzcy1tbE51NElmbG9iVVlOME8wMTM3N0ZfUllta25zSXA0MUQ1aHNpY2h2Zk04dV8za0pkMkdUNzUxa3RLU0N0V1hJLXZQMWFoYmJOSXNHTUs?oc=5",
+      "source": {
+        "id": "al-eqtisadiah",
+        "name": "Al Eqtisadiah",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 7
+      },
+      "publishedAt": "2026-12-23T11:50:51.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "agzjuin",
+      "title": "شركتان تابعتان للسعودية للطاقة تُوقعان عقدين مع هيوماين - Argaam",
+      "summary": "شركتان تابعتان للسعودية للطاقة تُوقعان عقدين مع هيوماين &nbsp;&nbsp; Argaam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DRDVuZWR1aTk2THdZQ09pZDRYaG5MZTd0RmUtVEdodTJ1SXJwcjlZdk9PeHdKMTBjcmxtSEVzTHRUWlRQdjcydjhnODhMczJ1dkZLcjZ0bnIxR3lmYmZ2Y21paHRyR0NRM3c?oc=5",
+      "source": {
+        "id": "argaam",
+        "name": "أرقام",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T11:45:13.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a9hnxlk",
+      "title": "Fashion Commission: Fashion, Beauty Industry Contributed 2.7% to Saudi GDP in 2025",
+      "summary": "",
+      "url": "https://english.aawsat.com/node/5355980",
+      "source": {
+        "id": "asharq-al-awsat",
+        "name": "Asharq Al-Awsat",
+        "verified": true,
+        "saudiOnly": false,
+        "priority": 3
+      },
+      "publishedAt": "2026-12-23T11:44:53.000Z",
+      "image": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1922349_0.jpeg.webp?VersionId=dZ90nRfRckRON6UWBE4yu1U3ecVq2SYL",
+      "tags": [
+        "FASHION"
+      ],
+      "lang": "en",
+      "category": "economy",
+      "alsoBy": []
+    },
+    {
+      "id": "aeg42f2",
+      "title": "روسيا تعلن استهداف منشآت التصنيع العسكري والطاقة والموانئ الأوكرانية",
+      "summary": "روسيا تعلن استهداف منشآت التصنيع العسكري والطاقة والموانئ الأوكرانية &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8zdk5iQzFKTkxvQVF4UzF5V3dfUk4xTlcydi1GOUtQVkdWdGV0b3d2ekZDdHZPQm1KOUxtc2NhRTBLek8xUzBZ?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T11:44:37.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a13olnj7",
+      "title": "علامة \"CHERY\" تعود إلى السعودية بثقة .. و \"TIGGO V\" الجديدة تتّسع للعائلة ولكل خططها",
+      "summary": "علامة \"CHERY\" تعود إلى السعودية بثقة .. و \"TIGGO V\" الجديدة تتّسع للعائلة ولكل خططها &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBWZWFtZGVZR1ZqaF9TQlZMMzd4S2JiNlAxSUJuUDllSldMMEhKSjVJd1Zubm1NMjFleWsyc0pCN2pyQjBTSUZr?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T11:40:28.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "acetgf4",
+      "title": "\"براينسا\" السعودية تفوز بعقد لتوريد خرسانة مترو الرياض بـ131 مليون ريال - الاقتصادية",
+      "summary": "\"براينسا\" السعودية تفوز بعقد لتوريد خرسانة مترو الرياض بـ131 مليون ريال &nbsp;&nbsp; الاقتصادية",
+      "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxNZFZWcFE4UFJ6R05BeUFReFhTNXJFTVNRX1Q2QnlEQld3eTRsQ1Z0SlNHR2xySGYyUklCT1ZLSVdJWXJMZkoxSGV5X296WFFrQ09DQm84Q1hDZldBejIxV2tsTXlKTmp6eFp0Wl9jZjh3WU5JRXZ5eUlmUno1TzZCc25DNDlLc2hvR0RmMURWdjkwdm5Ibl9VdkZfcDFBVURUdXNhY0JLdEp1M2dwdGNsUkp0Y0d0NW50N3Vtc0ZJQmVsdUVjSklWMkNiVmMyR0hEaFV4aWNRcld5eTdRS21Ha0FJdGdUR2ItaXJRRGcydGZ2c2xHdGs5bWtqTm5DalZGZ3dicnhNdmtfMGhJc1ZMVVZpNmtCMVlOZVU0VXBFYjNPcHVYdHU1Zkc1TFUzdkQ3bkVLdEFvdGRveHhaODZKN1NhZVpIblFvX29fTmJKbjVuT3d4M29PS0xlWE5kOElfcktoQWlTRHptU1dqX1RSMm9QNEc5SmsyWWZRTlowNFhERFRQcFdDV0o2RW5Gc0N5LU13M3kxeDJYelNraHlMa05YbGZGczljeGNWYlNERl9ZMjdWWkQ4bnU5NmRpUlZmdXFPUWF0VUY5dWM2Mi1wT3F0TFY4S2U4QnYxVU5mUWRCQWlocG1zR0NfdnozcXgzbzhlWXVJemZkZDZUX09qRndLQ3RxYjNqcTV4RUlGSE11bGwxQ2ZFTU9sT0hxbE16SVFheHJHMmFCVE5IS0lzQm53Y2U4VkMteFVpbU1malFMeTZoN0hQXzE1QWJ6ZU0?oc=5",
+      "source": {
+        "id": "al-eqtisadiah",
+        "name": "Al Eqtisadiah",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 7
+      },
+      "publishedAt": "2026-12-23T11:35:29.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "vision-2030",
+      "alsoBy": []
+    },
+    {
+      "id": "a198noq0",
+      "title": "\"سيتي جروب\": ثقتنا بنمو الاقتصاد السعودي تدعم توسع أعمالنا المصرفية - الاقتصادية",
+      "summary": "\"سيتي جروب\": ثقتنا بنمو الاقتصاد السعودي تدعم توسع أعمالنا المصرفية &nbsp;&nbsp; الاقتصادية",
+      "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxNOHZWWnBhY2k5SURGTTd0Q18zN0hra0s1T0N0ZHpkOVlKZnhfN1FEUjZlZHdHaGFtb3djVlNpMVA1SGx6VzlCcFl1cTRIZWFLTGRXS1dPQ2ZkM0J5Z3Z2cGIyRDNuaE4wem0tUzk4Z3hFY1BreS1XSm95di10YU5wbFhCQmJnWlBOM2trVmJwSmh3amxFY3B2SlkzSi1aNnBldWg3RkVieWYzcnlOcVR6WUNYRkY0aHU5Tkh5UmQ3SzBQcUVOaWxoS2dYOTVJU3VIb2hOTzY5WW8yVUVlQzJtdTZ1dXh5YWFCakRVQ3M3YW5LVEk4RlBJVUVsSGwzR3RQWjR3VXFIOFdnRndNeXktVWhmajhrclJFdVlFQVJFMWxDSXRzQmVjRUw3aElTbWNBaWl6SXNTVnVhVkpZN0tXUmtWOVhVblhwZmxwSW9DQ2I1aWlQS3ZUdTZkcHVpMjh2LXFOTTRzUnJEdDJtZ2xUTHZVTUNlcl9NcDI5eTlhdm5Sb2ZDTmFPZ3U2V0NzUGpWVU1KTXo4Y1ExQnpDd2xhU3FXY0RQYktCMzBubjR0NkZrRXdqMGNnME9BZU1GN2Y3b1NnTWhUWDR6cUplcDI0bnJSYWR5TXBCQXYxQjV3cXo2YW9Ya3Y3TGRvekFrYWZISFdvUi1BVTR4aWJCbVdsTjE2ZWRjdnU2Uko3eVBLakV2RFBtMXU5alZPMWpPNDlZam1oUkJIQXpuRU9hdDdpeGttcXk3TGRaX0VfVW9yb3VMUQ?oc=5",
+      "source": {
+        "id": "al-eqtisadiah",
+        "name": "Al Eqtisadiah",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 7
+      },
+      "publishedAt": "2026-12-23T11:35:29.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "economy",
+      "alsoBy": []
+    },
+    {
+      "id": "ahkj1av",
+      "title": "الاحتلال الإسرائيلي يواصل خروق الهدنة ويستهدف المنازل ومخيمات النازحين في غزة",
+      "summary": "الاحتلال الإسرائيلي يواصل خروق الهدنة ويستهدف المنازل ومخيمات النازحين في غزة &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1FcWNmTnQxY3dSQ2RncmlUaUVGeHBMZ3pIdEpnYktSUWt2MVZIemdfdjV1cDlKdDZldThZZ3ZDeHlJbGpOOXBB?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T11:34:17.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1d3dvi6",
+      "title": "أقوى موجة «نينيو» منذ 1950 تقترب من ذروتها وتوقعات بعام أشد حرارة",
+      "summary": "أقوى موجة «نينيو» منذ 1950 تقترب من ذروتها وتوقعات بعام أشد حرارة &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wRWNKMDhObU9BS21BVjlNMzdRVldZaUlWVGo5Q2Rydnpma092ejJlZ1FLWVVNeVlFVHRLNXQtX3doOUVSaFRR?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T11:33:57.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "ajjxfy6",
+      "title": "الاحتلال يعتقل خمسة فلسطينيين ويجدد اقتحام مدن الضفة الغربية",
+      "summary": "الاحتلال يعتقل خمسة فلسطينيين ويجدد اقتحام مدن الضفة الغربية &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE91VTBlM0NoN1Y5Vk1RelVEZDFmY25NXzZrWmZNb2pIdURUMGdpcDUxMGxaSVYwRU1GNVR1X21SOVdNUlNRSVNv?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T11:33:57.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "anyhob8",
+      "title": "«احتواء» ترسم مسارا جديدا لتمكين المتعايشين مع الفصام",
+      "summary": "«احتواء» ترسم مسارا جديدا لتمكين المتعايشين مع الفصام &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5QTDJDMTMtSFZSZUZsOUl2bXRpMEI1SjFwcUdSQ3B3SGhWbXhSeE80eDBCZERYdjRrUjRBWmhObGItNDNKaFhZ?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T11:33:57.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a17zxefv",
+      "title": "كييف تعلن نجاح أول ضربة بصاروخ باليستي محلي الصنع",
+      "summary": "كييف تعلن نجاح أول ضربة بصاروخ باليستي محلي الصنع &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE90aTlNU091X3hsODM0UXJMUlhlNGg2a0FPRkVCR1JsQ2NVV2hCS2tXMVFORF9kRHB6SXR4MC04MlJQWWFJcnk4?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T11:33:57.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1qacewg",
+      "title": "الاحتلال يقتل فتى فلسطينيا ويحتجز جثمانه في طوباس",
+      "summary": "الاحتلال يقتل فتى فلسطينيا ويحتجز جثمانه في طوباس &nbsp;&nbsp; جريدة الرياض",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEbmdmT2dyZTNZaVc4ZlZTTUtCSFV6a1ZTSXd4c0kxWURxU0FGSWpzdy12d3F4RGlPMks3OHFHNFo2c1pUU1dJ?oc=5",
+      "source": {
+        "id": "alriyadh",
+        "name": "جريدة الرياض",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T11:33:57.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1bba0w2",
+      "title": "الاقتصاد العالمي في 2026.. سببان لتباطؤ النمو والذكاء الاصطناعي يلعب دور المنقذ - الاقتصادية",
+      "summary": "الاقتصاد العالمي في 2026.. سببان لتباطؤ النمو والذكاء الاصطناعي يلعب دور المنقذ &nbsp;&nbsp; الاقتصادية",
+      "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxQUi1yaXRtRElSaW1wVTYzblAtSU5aOU1SZmNxdG5xZUZJVkRmbVhOWXJPOGQ4SXBtYnBSYlNoX3VXTFdIRVNqQWd1STUtNTZJcHVGeS02WlhELUtEaXlOelo5NWdaWXlpMjQ2cjVhZ3VtTTNPMHZjMkVXNkpLTHIzRXZTVUJtZk5Ub0VDOUpvUV9TaVEyR0p4UGlRUzdYUWRTUWc0Yk9IS3d4Yy1velBxcnQxRDRhRXRUTHNNN0d5d19xX0lSS2ZVcU1xX2VnSGczbF9KeURpNU1NQlVXekQ2ZFl1a0JBZWF0bjN5QWFnbVlXMWlyQnNuNEFhSUVnYUVHR0hZbkV5QlNzVEl2dWlIdjd3LTdZSWpERHprTUNkZ3dNY0l2Vll6a29Jbm4zWmVYWGpuZXpnc29sUUNqTHhBaFh0TTJXWjZwdzBFLWJSekpaRmVqNmRzTDQ3ZzEta3RDYXI3MUp4SzV3VU1hRkMzT2R3VVBoS2RxMWxMSFBrN3dSTWFDTGZUaFpySTJXbTF1bi0tUE9LMlE4Zm5weVk5bGtfeC01dkhhTW9mRC1QT0FYNWNNYkJQRW9KVWdOeEJObl8xeXgzMi1JcVhzVkJhZWRrVEsxY25zNzd2T2p1d2dKZ0JTZ2VyRDc5ekpkeEJnTHRqNGo2MEVRVGszU0dabVpNLWNBbEFyZzF4dUNtczM?oc=5",
+      "source": {
+        "id": "al-eqtisadiah",
+        "name": "Al Eqtisadiah",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 7
+      },
+      "publishedAt": "2026-12-23T11:30:34.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "tech",
+      "alsoBy": []
+    },
+    {
+      "id": "atui3s5",
+      "title": "السعودية تقدم دفعة جديدة لدعم الموازنة اليمنية بأكثر من 224 مليون ريال",
+      "summary": "بتوجيهات القيادة قدمت المملكة عبر البرنامج السعودي لتنمية وإعمار اليمن دفعة جديدة بأكثر من 224 مليون ريال لتغطية الرواتب ودعم الاستقرار الاقتصادي",
+      "url": "https://www.alwatan.com.sa/article/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%AA%D9%82%D8%AF%D9%85-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-224-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%B1%D9%8A%D8%A7%D9%84-%D8%AF%D9%81%D8%B9%D8%A9",
+      "source": {
+        "id": "al-watan",
+        "name": "Al-Watan",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 6
+      },
+      "publishedAt": "2026-12-23T10:52:19.000Z",
+      "image": "https://media.alwatan.com.sa/uploads/2026/12/1798023035152-644231669.jpeg",
+      "tags": [
+        "محليات"
+      ],
+      "lang": "ar",
+      "category": "economy",
+      "alsoBy": []
+    },
+    {
+      "id": "a14aaxyp",
+      "title": "سياحة وترفيه / أمير المنطقة الشرقية يستقبل الرئيس التنفيذي لشركة مطارات الدمام - وكالة الأنباء السعودية",
+      "summary": "سياحة وترفيه / أمير المنطقة الشرقية يستقبل الرئيس التنفيذي لشركة مطارات الدمام &nbsp;&nbsp; وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5tbzZaOXJuZWlhZDljSmdDWG5lVVU3ZTRyTWpGb0pGN2FCNmVMZlViSzNrNFdmVkJmMEc3N0l5Uk9NSGdxREE?oc=5",
+      "source": {
+        "id": "spa-ar",
+        "name": "وكالة الأنباء السعودية (واس)",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 1
+      },
+      "publishedAt": "2026-12-23T10:39:29.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "culture",
+      "alsoBy": []
+    },
+    {
+      "id": "a1nisa1o",
+      "title": "السعودية تستبق مخاطر الحوسبة الكمومية بمعايير تشفير منذ 2020",
+      "summary": "السعودية تستبق مخاطر الحوسبة الكمومية بمعايير تشفير منذ 2020 &nbsp;&nbsp; العربية",
+      "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxObjZaZHcxd1RZNHZGWndWcXdkeng0MlVjOGd5Y1E3eG42U1NnTzNIamhWdjZ4S1FvWWNlbUN5eW9Nc0NLMV9jd21kWXZsNElhRHV0YTRZVnZKWHQ0dHZWVnpEMnBDZ193T1lSSHk3RTE1QnVsUVhQbFpFWldNUmJ1M0Zxb2YyTWxsd3pIZ0V1WjY0RjFRQzJpdDl5VXIxaHFjU21QUFlrZzNXME5MRFJ2aG1leWxaWjdXY3NfSVlYU1QybUo4UUpRd1pIS0x3SVZ3S1BsRnUzbzcyeGJKaC0tUmotVkl6MkVBc2Q5WFFWWk00dTE3SHRCUzBmbS1IRS0zRWl6amRnLVo5T2k4d2VwalZPQ0dCdzhvOEpwZ0QzTVlranZoMm9TaDJBWkxBRDNOb18zTDhvZVRTT2pCZEZLRzlsRVhZY3ZKUGpkMkZYVjQ1VUlmZ0FHVWl4UDUwd0UySi0weHZGQ1c5VE5yRnV1SW1DWTNtV3dTTkRhb1BUd3BtdkVtMmp3TTBieUd0QnVYcnZPMEtTNUp0UnJaaC1tU0xZZ1BzWmlOemlkMjd0RHV4VUl1M1FxR2V6MHN6cFNXaWdPalNaRlBZYTN5UDNHTVNBY2htRS15NzdZdnRJQ3FmX3dFRnJ0WnMtNy1WTlVJNC1F0gH4A0FVX3lxTE8yaGZUVUNQYnNNOGctSTZQY3l1Z1VKOGVWVWlldXBvTEZmTEUxcHlLTTRDUC1DcGIxTHhzZFAzSHlBRzVHQ1J2dWNnODNJbzg2V2I2dFZPRDh0dVVMT3lhSkU4WF84eXUwbzZMRm9xTVZtZlY3cDFLYWFzRFlFRlVkSm4yMmV6ek94TjFTWTdPVE04R2NYbmZKYWFtanVKdXFpSzVHRGFPR2s2ZncwZjZ6cW5vV1Vlb3RyYmR1M0YyZzkwNEplNDVlSTdFTURIancxSTVXMkotSmJFZVVwSnNkWjV4dnlQRXVrU0dBNEZ3MWJJR19yaHhXWjlENHJEYUNkWTBISGdSeUpVTmtqU2IzV01FQmJjRVQ5S1dEWms0dk1tVTB1RnJaUUwxbzVLRmZzbDV2eFI2eFBkb0luSC1yN2FnbEl4dEZFU3FHT3VQb29UelBSLVJDRUFxbUVoX3JCMml0b2h4ZEl1VlhvUzNfWVVRMnZDbmtVZmM4VjRWemRBUkkyNnVOcmd6dFhmcms5ajBoWHhKTDBLRUM4Y2tXM2JvRDQ3UVlDcjJFb1FnMnFvXzZNLW4tSkxpcDQwRVMxaTYzaDJnS1JlNHZwNE05TXBVLTE1RUt4UWY2RmdyM002Y3U1VVpNY3kxNk9nYlJZQ2gydnFDOA?oc=5",
+      "source": {
+        "id": "alarabiya-ar",
+        "name": "العربية",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 3
+      },
+      "publishedAt": "2026-12-23T10:35:00.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a6iytgb",
+      "title": "بلومبرغ: سلة للتجارة الإلكترونية تخطط لطرح أسهمها في السوق السعودي خلال 2027 - Argaam",
+      "summary": "بلومبرغ: سلة للتجارة الإلكترونية تخطط لطرح أسهمها في السوق السعودي خلال 2027 &nbsp;&nbsp; Argaam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zZXRUamVJbWRlMVhkSVJjQkx0WVJGWmtIWnc2RXFMMWNPRE5nakUtdkN0dklIZWY0ZW92TmN3V0xpVEFrYjVKWk50YlNqamFuZ0s3QVFCUktPcm8xQTJublVjNGFIbmtZRkE?oc=5",
+      "source": {
+        "id": "argaam",
+        "name": "أرقام",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T10:32:21.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1ads997",
+      "title": "Citi: Saudi Arabia is a Strategically Important Market",
+      "summary": "",
+      "url": "https://english.aawsat.com/node/5355945",
+      "source": {
+        "id": "asharq-al-awsat",
+        "name": "Asharq Al-Awsat",
+        "verified": true,
+        "saudiOnly": false,
+        "priority": 3
+      },
+      "publishedAt": "2026-12-23T10:16:07.000Z",
+      "image": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1922241_0.jpeg.webp?VersionId=0Kv37QQI1SjkcR0ZM5VHjXtD9ZcBCgnl",
+      "tags": [
+        "BUSINESS"
+      ],
+      "lang": "en",
+      "category": "economy",
+      "alsoBy": []
+    },
+    {
+      "id": "a1iszwdh",
+      "title": "سعوديات يشغلن مصنعا بالكامل في الرياض باستثمارات 15 مليون ريال سنويا - الاقتصادية",
+      "summary": "سعوديات يشغلن مصنعا بالكامل في الرياض باستثمارات 15 مليون ريال سنويا &nbsp;&nbsp; الاقتصادية",
+      "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxOTDRwMzJLajBqV3lGeGxYTjVFcDhjVU9vOEYxbnVsU09Sb1A3Y283bUNQNUIxdzRtSWpfb3JtWTlwVUF2QjZITlNSanAyeF9qREZRanEzXy1ldHppY3VPWHNnUm1kazllV01ONFlSWEpPQkRtZ2NtMk1QSk1WWGtFbnAyWk1ITDh4U0FnV09TM1BEeUliQVdzOVU1UlY3VDBzTkEzXzQwY0Izb1BGWnU5c0xBT0F3TmVsY1dLckpfZVpIYVdHS2JPVHl3NWhnZ3h3T09GUFpTczhteFhtRU9DWURYUlBFazgwQWphcmNRR01RbkktNnlFMjlwSVZIUkhBVGNLSXkwdWU1WUkzbjJMWHBPOFlqVWtQSW9Da2VKaTRMaHYxSDRCTDcwMjBFcFp5WnVzeEUwS2Rsel9YbHE0ekJNMlRHWDZCZnVHOW9EYXk3VFN0RXVLUjdmczlxTGlWQ3JrLUxXdW5mOTNubkE4NkhyQUdpTWZ4ejVKQ3BUbmNxYjJyUlRBdWJlWXh1elh1UkVnWU4xT1dqZUUzWE1SZXBULU44enNoQWVndUc2Y2g3MERPWHAxcWdwcGtCNUZBbG00X084Q1pCMUt2UXJsVmM5V044WlVVcjRHQ1JPdGFkcm9DNmpaQlBpNXZ1Z1ZpcDBEODZQeDNnMGJ4MEpyUWZhNHpyUEdVQ1ZfSWt6N25XanQ3TlJhbDlJR1BrcTZWQjVXdHNLN3FPYUhNRjlWZDVxUjZFOHhYRUpkckh5RGEzaEdoaUtyd3V6X3dFdw?oc=5",
+      "source": {
+        "id": "al-eqtisadiah",
+        "name": "Al Eqtisadiah",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 7
+      },
+      "publishedAt": "2026-12-23T10:09:31.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "economy",
+      "alsoBy": []
+    },
+    {
+      "id": "a12lcln7",
+      "title": "Saudi air defenses intercept Houthi cruise missile, two drones - Al Arabiya English",
+      "summary": "Saudi air defenses intercept Houthi cruise missile, two drones &nbsp;&nbsp; Al Arabiya English",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQVp5bkdKOU9QbHhweVNSVFZiTFFMRnNfVThXZmFMdDU1RlFjZDVrdkMxNjUtdE5HbEVMS1pHVWRRMDkxc2Q1b0dqZGI0NXRuR1RQSVJlbGNLN21iQkRRTWhDSlZTcTJpNV9MRVVrSUg1Y2Q5ajhzVm10U1VUNEZNcEhWVlMxbDZkV0UyXzBqUGhxRV81d3RIaHIxaV95U3VKSTEzdHJBUnZYa1ZXVlVJa00yczNpcTZCSm5B0gHAAUFVX3lxTE4tdkg2RjNELXdVVjlKTXlxM0w0cnZ6ZkVwUl9HQWlzY2Vhd2p2cFJtcVpBdGU0MmZMeDREdnA1Mm1BUlh0emwweXNIN0JQMVlCQ0ZQZ1Z4RzhrSF91YXlYSWlxdDNCWTVCdEMydGx2MXRjR2d5WVp5aVV1MXdfbVI2WWhLNTlfbV9pTEp0MTlkMVZDT2tpbURObkROVmhvSVQxeUFIYTEwVDctVlVzaVN3VUlYc2prUG9wT2xmd0Y2RQ?oc=5",
+      "source": {
+        "id": "al-arabiya-ksa",
+        "name": "Al Arabiya",
+        "verified": true,
+        "saudiOnly": false,
+        "priority": 4
+      },
+      "publishedAt": "2026-12-23T10:05:00.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "en",
+      "category": "tech",
+      "alsoBy": []
+    },
+    {
+      "id": "ajm4xps",
+      "title": "اعتراض وتدمير مسيرة حوثية باتجاه الرياض",
+      "summary": "الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض، وفق ما صرّح به اللواء الركن تركي المالكي.",
+      "url": "https://www.alwatan.com.sa/article/%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D9%8A%D8%B9%D8%AA%D8%B1%D8%B6-%D9%88%D9%8A%D8%AF%D9%85%D8%B1-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%AD%D9%88%D8%AB%D9%8A%D8%A9-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87",
+      "source": {
+        "id": "al-watan",
+        "name": "Al-Watan",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 6
+      },
+      "publishedAt": "2026-12-23T10:04:53.000Z",
+      "image": "https://media.alwatan.com.sa/uploads/2026/12/1798017337840-758469832.jpeg",
+      "tags": [
+        "محليات"
+      ],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1c4nlih",
+      "title": "\"أرامكو\" تختار 10 شركات ناشئة في تحدي الذكاء الاصطناعي وأشباه الموصلات - الاقتصادية",
+      "summary": "\"أرامكو\" تختار 10 شركات ناشئة في تحدي الذكاء الاصطناعي وأشباه الموصلات &nbsp;&nbsp; الاقتصادية",
+      "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxOb0lOR3ZDc0d1c2tfRVR6RUdJNjRYQVdQaEpuM2k5SGlITzFPVmRLMHBkVzNJYktTNUhpUkhWVnNiVEtrSnA2LVI4WlgwNW0zOHc5TllGb1EzZ1VRaTYwVTJIbzdRdk5PdFdRbU5HZUZ0bFBINjVTVUk0Ty1Za3ExOVlXU3MwQ3c3SWF6d0hpV0I0RUJ0blhHcFNtUUtIT0ZFZlUtMFRRNFVBWVk2RVJLNDFzM0hZQWdEeGJMTTBhVlNtNUdaUXR2bEw0UHVOblBwTDNmWjJwcDV0ci0tNEVVZm42U0p0U1hrdlVBN3Z5d2VQVkw2YlVPczlfczRqR2dDM0d2NWczRkdiNjJVNi1zN1djVXVUMThGSllDWmp6SW9ldVhNbWZTQllCYW9xbzZseS1jWkNTN1otczE5bjAwZlZlTkJhT0d5NUllaHFJWTNWQ2VPbDZ6NGtTSVEtMGNFVmVicVktUld6S2o1WTE0VEhVaFV5U1hRSmlHTDBxRGtsclR6YnBDYTREQjk2aDM1SFNHcV9IMnI5dWhMYkNoMjlWQWlsOGZtdG9hWm1qQnJmc2w5VmgxSEdzV3dCYXZqZFhZNnd2dlZpem1FVWRlbjkwN29YTzhLS0hxLWJMT05UUXdOWXlKOUlBdzJLaUdYVk1rampSVkN0ZFNpTWQ3eE5wd0kwbGRJeWh5MGp2aGY4NDRjQTczMHkxbGwxU2dxMUlsR21nSFpkdkc5b2JPYkczYl9HX2h1cHNWcmJzdUNSWE9tR2Nfekc3c2o4UQ?oc=5",
+      "source": {
+        "id": "al-eqtisadiah",
+        "name": "Al Eqtisadiah",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 7
+      },
+      "publishedAt": "2026-12-23T08:39:04.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "tech",
+      "alsoBy": []
+    },
+    {
+      "id": "a170e42c",
+      "title": "سياحة وترفيه / الحكاك شرق رابغ.. الماء ينحت الصخر وعينٌ تسقي البساتين - وكالة الأنباء السعودية",
+      "summary": "سياحة وترفيه / الحكاك شرق رابغ.. الماء ينحت الصخر وعينٌ تسقي البساتين &nbsp;&nbsp; وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1sNjA1bW1YQ0F2RTJwemw3cTlUcjhDOU54WGZDYWRZMVgzOTB3OEJNMlhveVU0VkhYb0pkX0k0X3dRTjJUN2c?oc=5",
+      "source": {
+        "id": "spa-ar",
+        "name": "وكالة الأنباء السعودية (واس)",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 1
+      },
+      "publishedAt": "2026-12-23T08:33:03.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "culture",
+      "alsoBy": []
+    },
+    {
+      "id": "ar8xpch",
+      "title": "برعاية أمير عسير.. اردارا توقّع اتفاقيتي تشغيل فندقي ومذكرة تفاهم لاستقطاب ثلاث علامات عالمية إلى أبها - Argaam",
+      "summary": "برعاية أمير عسير.. اردارا توقّع اتفاقيتي تشغيل فندقي ومذكرة تفاهم لاستقطاب ثلاث علامات عالمية إلى أبها &nbsp;&nbsp; Argaam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxaGoyQUUtLXZGN0ZhR0VVTjBpVUhqQ05DVjN3WExFckEwUmZNcWdOUE5uamg4OXJiRGNIQ0hOeU1UczNjbHJfRERqeWt4cFJDYjVHZnJ6amRsZkg4ZVZzTXFsUkRnNnlmakE?oc=5",
+      "source": {
+        "id": "argaam",
+        "name": "أرقام",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T08:17:27.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
     {
       "id": "ahi3kkp",
       "title": "HONOR تكشف عن تقنيات التصوير من الجيل الجديد وسلسلة HONOR Magic9 في السعودية",
@@ -314,6 +1820,25 @@
       "alsoBy": []
     },
     {
+      "id": "a1cjten9",
+      "title": "عام / تعليم المدينة المنورة ينظّم الملتقى العلمي الأول لمعلمي ذوي الإعاقة - وكالة الأنباء السعودية",
+      "summary": "عام / تعليم المدينة المنورة ينظّم الملتقى العلمي الأول لمعلمي ذوي الإعاقة &nbsp;&nbsp; وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBHZFRlYlBCVmdrRXEtV2NnR0VvdVFpVXhwVWxsQjJON1dBR3FkdDBKMTlUMENTMHN1emNTeWdiOGp0aHJDNkE?oc=5",
+      "source": {
+        "id": "spa-ar",
+        "name": "وكالة الأنباء السعودية (واس)",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 1
+      },
+      "publishedAt": "2026-12-23T07:20:26.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
       "id": "a10t96x5",
       "title": "\"الحمد لله\".. كلمتان اختصرتا 40 عاماً مع تدشين وزير الطاقة \"كابسارك\" - الاقتصادية",
       "summary": "\"الحمد لله\".. كلمتان اختصرتا 40 عاماً مع تدشين وزير الطاقة \"كابسارك\" &nbsp;&nbsp; الاقتصادية",
@@ -370,6 +1895,44 @@
       ],
       "lang": "ar",
       "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1ycnsio",
+      "title": "شركة تابعة للكثيري تحصل على تمويل من الصندوق السياحي بـ150 مليون ريال لإنشاء فندق بأبها - Argaam",
+      "summary": "شركة تابعة للكثيري تحصل على تمويل من الصندوق السياحي بـ150 مليون ريال لإنشاء فندق بأبها &nbsp;&nbsp; Argaam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LYmZzTmtvQlg0NDhOcXVkOVpoOEtQNWdXUzF0OE5IWUpidTVIb3NveGlkWmZ2Ny1YeDgxTS1UVTVNM09CQi1xS3ItUllJNzFCWkx6WVlMT3NlM0N3SVdZUEoyNHdzVnZzLXc?oc=5",
+      "source": {
+        "id": "argaam",
+        "name": "أرقام",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T06:45:57.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "economy",
+      "alsoBy": []
+    },
+    {
+      "id": "ajcnitt",
+      "title": "أسمنت الشرقية تعلن توقيع عقد بقيمة تقديرية 131 مليون ريال ضمن مشروع مترو الرياض - Argaam",
+      "summary": "أسمنت الشرقية تعلن توقيع عقد بقيمة تقديرية 131 مليون ريال ضمن مشروع مترو الرياض &nbsp;&nbsp; Argaam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5memUzYTZXajZPTlh0VE45akZjUktSUThqcEpnZGdSM3QyM0QyR3AxU0hYOHFsTFN3ZjBLeDgwcFBWNUtQbjZNZHJGVER6TFFNRVFBbTlxYTlnOHpjcTdaVXF1c2FkcV9mRWc?oc=5",
+      "source": {
+        "id": "argaam",
+        "name": "أرقام",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2026-12-23T06:24:00.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "vision-2030",
       "alsoBy": []
     },
     {
@@ -434,6 +1997,25 @@
       "alsoBy": []
     },
     {
+      "id": "aptedsi",
+      "title": "لجنة التجارة الأمريكية تقاضي \"روبلوكس\" ورئيسها بسبب سلامة الأطفال - الاقتصادية",
+      "summary": "لجنة التجارة الأمريكية تقاضي \"روبلوكس\" ورئيسها بسبب سلامة الأطفال &nbsp;&nbsp; الاقتصادية",
+      "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxOQnJCRm5uY3h6TXBqRkVYTEhTQUt6ZVMyX000M0tIbXdEZVZ4ZWtvY0l3VTMxRWhudlAybnE2MlpLRy1NQ2prYlVjdGN3X1RHRXB4dlVWRFZCVGdQY0xhaGRwNEFRVkhVV2J0d0JOc2FyMW5kcWhIMkx1VjhnV2g4MHZXaHozTEpNenVXYnpGTHNrdU85RmtFRzV6VE9qVDRtalB3eUJmZ1R6bl9aNkNTQ1dfakVSYm5ERXVVb0VUUG8yVUR1LVJ5SmNrQ0VLbF9TTmZwZHhKWkcya2lkS2ZfMzh5Y21VaTFXMGlEVllfT2t5ZGMzbXNrV21RaFYtZV9SUWdMenFEV2ZVLTlYa2hmSDMyanNkU2taYnVpZHdHSnE1V2o4T0NSeXhiUjlTelpTOXk0TzZ6aDl2cWtsS01uNFZuNEhwMHhXb0JYWjFDem95YWhvRklWOUJVWmxqVzhYbHFOLXdQOGdEeVl3VS1KcVJnUmczSmRBai1yYklQbXlxWDNUd1JfOXZjZXRiVWJtSEdSY3QtSV9oQm1XR21UUVc0RTBPN2hXR24zd0ZRZ0ZhQlFWMGlpbjQwU21uMzc5V2I2SXZpNHFocnFkQ1F3b0tTRkJBS2FybC1QUjQ5NzZwcGc1SWJSa0ZJRjRYblJ2bDh3U2RpcGN4Vkxib1BLcXRKOURvdXRhQ1czU0pNSHBGYi1HR1U3UVA1UUdPLW5oMnA1eHh0aHF1clNvZkhzUWRXeWdPMkx2TXdlN0xfTlg?oc=5",
+      "source": {
+        "id": "al-eqtisadiah",
+        "name": "Al Eqtisadiah",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 7
+      },
+      "publishedAt": "2026-12-23T05:19:25.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
       "id": "arjeztb",
       "title": "هجمات سيبرانية تطال مجموعات عالمية كبرى .. والمركزي الأوروبي: احتفظوا بالنقود في المنازل - الاقتصادية",
       "summary": "هجمات سيبرانية تطال مجموعات عالمية كبرى .. والمركزي الأوروبي: احتفظوا بالنقود في المنازل &nbsp;&nbsp; الاقتصادية",
@@ -472,48 +2054,10 @@
       "alsoBy": []
     },
     {
-      "id": "a1c4nlih",
-      "title": "\"أرامكو\" تختار 10 شركات ناشئة في تحدي الذكاء الاصطناعي وأشباه الموصلات - الاقتصادية",
-      "summary": "\"أرامكو\" تختار 10 شركات ناشئة في تحدي الذكاء الاصطناعي وأشباه الموصلات &nbsp;&nbsp; الاقتصادية",
-      "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxOb0lOR3ZDc0d1c2tfRVR6RUdJNjRYQVdQaEpuM2k5SGlITzFPVmRLMHBkVzNJYktTNUhpUkhWVnNiVEtrSnA2LVI4WlgwNW0zOHc5TllGb1EzZ1VRaTYwVTJIbzdRdk5PdFdRbU5HZUZ0bFBINjVTVUk0Ty1Za3ExOVlXU3MwQ3c3SWF6d0hpV0I0RUJ0blhHcFNtUUtIT0ZFZlUtMFRRNFVBWVk2RVJLNDFzM0hZQWdEeGJMTTBhVlNtNUdaUXR2bEw0UHVOblBwTDNmWjJwcDV0ci0tNEVVZm42U0p0U1hrdlVBN3Z5d2VQVkw2YlVPczlfczRqR2dDM0d2NWczRkdiNjJVNi1zN1djVXVUMThGSllDWmp6SW9ldVhNbWZTQllCYW9xbzZseS1jWkNTN1otczE5bjAwZlZlTkJhT0d5NUllaHFJWTNWQ2VPbDZ6NGtTSVEtMGNFVmVicVktUld6S2o1WTE0VEhVaFV5U1hRSmlHTDBxRGtsclR6YnBDYTREQjk2aDM1SFNHcV9IMnI5dWhMYkNoMjlWQWlsOGZtdG9hWm1qQnJmc2w5VmgxSEdzV3dCYXZqZFhZNnd2dlZpem1FVWRlbjkwN29YTzhLS0hxLWJMT05UUXdOWXlKOUlBdzJLaUdYVk1rampSVkN0ZFNpTWQ3eE5wd0kwbGRJeWh5MGp2aGY4NDRjQTczMHkxbGwxU2dxMUlsR21nSFpkdkc5b2JPYkczYl9HX2h1cHNWcmJzdUNSWE9tR2Nfekc3c2o4UQ?oc=5",
-      "source": {
-        "id": "al-eqtisadiah",
-        "name": "Al Eqtisadiah",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 7
-      },
-      "publishedAt": "2026-12-23T04:24:55.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "tech",
-      "alsoBy": []
-    },
-    {
       "id": "ac70kwd",
       "title": "الجدعان : لائحة نظام نزع الملكية للمصلحة العامة تضمنت تعويضا عادلا - الاقتصادية",
       "summary": "الجدعان : لائحة نظام نزع الملكية للمصلحة العامة تضمنت تعويضا عادلا &nbsp;&nbsp; الاقتصادية",
       "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxOdXFYaGRWbVNQX05QNjcweElfa1dOTUNiZWlOLTNTUm1GYmJFZ3oxakVkaHlvRWk2MXg4SUxKaFVMOFJqcVBWSVpEdHVRWDlXd3hyRkpfOUp6d0prQUlxUWVJbF9aOGdtVkhoNmZfNkZqUTdVSHpUQTJkTHBTWDh1a09GUmVFVnNGNk9MVlVCNHBub1o1RW5Da2p5VU11aU13aU14MFdzdmoxWEFLbmdMaWdicmRHamhJQ3RyZTdEZGV5c0FraU02WjNXbE9UWUJ4Sk14a19VbFU2VU1BX3I1TzBMQk1XSlp4SjRaWVhvQzhGYllvcXNaWGJ1Q04xamxoQ1EwbzZiRDZtWVJIYnJSeGFkUDJhUXUyTi1QTkp5c3RDcUpDTEEzR25rbkZDdmdUajB6Rzd4N1ZjMWR0WHlJMjJQM0hRdjJDc09naXNSajQ3cTdoeDRtMVJOZVFPMVpDUGlYUWFrdHh3ZXRZN0V4TW5hM0c2aEZDRU5NUDdoWGpST1BMN3R4cW9qMy03Q2RGY0t5YWdiRUNSZFo3LW1YZy0zekxLS1BFdUVXZ0I3S0xVUFRKWkZQQjFvSVExZV9vOVJmTXlVMDJvTnZQWGpYZ1czMkdXM2hxMGxmRm9VZmtaVzd6Mm9NMHBITmdKZE1XS3h1ZEFPM1U2S0JFRXc1VmFlMWN6eTdVQ3g1N2RIMlp5QURKcEQxMDVWenlOWkVYYjdsNFYxN2FXektWMjhZVTVSRjA1cVRQR29qRHZQZkxJZw?oc=5",
-      "source": {
-        "id": "al-eqtisadiah",
-        "name": "Al Eqtisadiah",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 7
-      },
-      "publishedAt": "2026-12-23T04:24:55.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "aptedsi",
-      "title": "لجنة التجارة الأمريكية تقاضي \"روبلوكس\" ورئيسها بسبب سلامة الأطفال - الاقتصادية",
-      "summary": "لجنة التجارة الأمريكية تقاضي \"روبلوكس\" ورئيسها بسبب سلامة الأطفال &nbsp;&nbsp; الاقتصادية",
-      "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxOQnJCRm5uY3h6TXBqRkVYTEhTQUt6ZVMyX000M0tIbXdEZVZ4ZWtvY0l3VTMxRWhudlAybnE2MlpLRy1NQ2prYlVjdGN3X1RHRXB4dlVWRFZCVGdQY0xhaGRwNEFRVkhVV2J0d0JOc2FyMW5kcWhIMkx1VjhnV2g4MHZXaHozTEpNenVXYnpGTHNrdU85RmtFRzV6VE9qVDRtalB3eUJmZ1R6bl9aNkNTQ1dfakVSYm5ERXVVb0VUUG8yVUR1LVJ5SmNrQ0VLbF9TTmZwZHhKWkcya2lkS2ZfMzh5Y21VaTFXMGlEVllfT2t5ZGMzbXNrV21RaFYtZV9SUWdMenFEV2ZVLTlYa2hmSDMyanNkU2taYnVpZHdHSnE1V2o4T0NSeXhiUjlTelpTOXk0TzZ6aDl2cWtsS01uNFZuNEhwMHhXb0JYWjFDem95YWhvRklWOUJVWmxqVzhYbHFOLXdQOGdEeVl3VS1KcVJnUmczSmRBai1yYklQbXlxWDNUd1JfOXZjZXRiVWJtSEdSY3QtSV9oQm1XR21UUVc0RTBPN2hXR24zd0ZRZ0ZhQlFWMGlpbjQwU21uMzc5V2I2SXZpNHFocnFkQ1F3b0tTRkJBS2FybC1QUjQ5NzZwcGc1SWJSa0ZJRjRYblJ2bDh3U2RpcGN4Vkxib1BLcXRKOURvdXRhQ1czU0pNSHBGYi1HR1U3UVA1UUdPLW5oMnA1eHh0aHF1clNvZkhzUWRXeWdPMkx2TXdlN0xfTlg?oc=5",
       "source": {
         "id": "al-eqtisadiah",
         "name": "Al Eqtisadiah",
@@ -548,105 +2092,10 @@
       "alsoBy": []
     },
     {
-      "id": "avs0dqa",
-      "title": "مصدر: تحالفان سعوديان ضمن المتنافسين على شراء نادي الرياض - الاقتصادية",
-      "summary": "مصدر: تحالفان سعوديان ضمن المتنافسين على شراء نادي الرياض &nbsp;&nbsp; الاقتصادية",
-      "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxNNENfZDZyU19ISjBfRFd1Snd6OE94MzZaOVoyeWQ4N1M0bTJtWjRvU3A0RlpBcmRuNWkwUVphX01UOWxCSzBFWFo1aGtRaGpVQTNIbUxrbUdGZVoyUEI1ekhobGNyaGZRdlU2Ml9kLVZQRmlRUnBjbnZyeXRjRERJZC1SSFgtRm16b3pLWVpHQ3prYk9hdGZtWHlGZzByVElCU2NwZmYxWlAyYWhUdVFRNnFHbHBlMjBocnJZRkM2TlNpZndpUVBiblZwVFVpZTdoQ1RxbXVQS0tOcmloaEx1TTlidlN5VmVOVVVfZ0lQM2dWa1FLTDdCdUtYMWh3R1E4RGVKOHExcEZqOUliWmFPNFBGVnIwUER3NU9sLUUyOG5CNlVyd1VNLWZHTEd2ZnktRnl5OWthN0oxQUJJaGtkOVRLUkFaTmdPNEM3anlZSUZWeFFDd082RDktQm50dnJDcW5td1hreENucGUxZVFtZ3p6TkZuWHhyTWNaelFwOExxWmNtS2RnN1FnV09hV1c4THV5eVNYTU1FOUJwYlBDdnoyU2t6RjdiUUZicDAxcUhqNGZDbDhjZVRnLTlUQUJTckZiVGtsak16bHVOeUNaazZKNWU5bS1uT0dnUjd1RGFRYUpwaFdPQUNtc2NkVWJPcEFxT25PTkQxdkNJSWtCUXFkLTRUWDRF?oc=5",
-      "source": {
-        "id": "al-eqtisadiah",
-        "name": "Al Eqtisadiah",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 7
-      },
-      "publishedAt": "2026-12-23T04:24:55.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a1bvj028",
-      "title": "ارتفاع أسعار النفط وسط تداعيات هجمات الشرق الأوسط - الاقتصادية",
-      "summary": "ارتفاع أسعار النفط وسط تداعيات هجمات الشرق الأوسط &nbsp;&nbsp; الاقتصادية",
-      "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNaUhpX0k1ZHVHRzhQLWF5eWFHVGxUYzhOZlZoMTMzc3pCWjFWWUhiRDhpTy1vVzFnXzFqSEFSX3JSOWpLbjE2clo1V0ZMS1FBLXdLYnBvQkVyOTA3UGRPNXpsNW5JTmloN3otSXhXd2pLY2VCRXk5OHpicksxSlB2aEVIMGR4ZVNEblpXNl9VNGlfcnRsTHllUmdnSC1OZVlTZjR4U2pBZTVnUURhS2VTUkF2ckpiRzdrekU0MmhzSm55NVFPYjlscV9neEsybHVTWk84bWVoRFFVOHBPZ0dvQ3J1TE5NNjRpMmZqYU5CZkNMMjlDbmFKQWdBS1gzMlN5Nm1CXzZXX3gyUExEZ3ZaM0V1c0tYWnAtMFVzaDA2VmhYTjc5X0Q0MjhJbkFWdEJIdGpXVGVtdmttdHZ5bUU2ejk3YnY0ak9qNHpZNnNjR21ySm5tNGoza19EUWhGajlJZll2QzcyaXBQd012SHlNc0JQSmRyb2I0R2VkOEJFSTNOM1BDZTg3SUdFdUJRZnVEc1Y1S3lnWnZZZGtVZ29zWExpVnR4Z2tvOWdtNGpwbmNIa2JVRWdNRGdQTnhQQVNDb2o5eHlWNldfMjUzSkd3?oc=5",
-      "source": {
-        "id": "al-eqtisadiah",
-        "name": "Al Eqtisadiah",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 7
-      },
-      "publishedAt": "2026-12-23T04:24:55.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "economy",
-      "alsoBy": []
-    },
-    {
-      "id": "aauthgw",
-      "title": "وزير الدفاع السعودي يبحث مع رئيس الوزراء اليوناني تطورات الأوضاع الإقليمية والدولية - الاقتصادية",
-      "summary": "وزير الدفاع السعودي يبحث مع رئيس الوزراء اليوناني تطورات الأوضاع الإقليمية والدولية &nbsp;&nbsp; الاقتصادية",
-      "url": "https://news.google.com/rss/articles/CBMizAVBVV95cUxOWlZwMWhPVmRrS0dqUVRvbHgtMkNiOU9Ja1ZHSF80Rl9kbFA1bVYyNzBTNnpSRkhDVnZQWEQzeXlvTzNxUXRZRENCTDkzNVdabVlYZ3BPcUE1SEU5LXZHemJDR2x1aGE2cC1TZzA3MnpHRU1odDh2RzFfN1NjcXRlU1BDekdwT0pDcGU0SjUzWmUya2JSZXluZFgyc2NlZzhSa1pYUElrSlI0dlN1UHlSSTFHQ1c2ejQ3dFlUd1pHVk9YaWs4SnlESkNXS2JZYlVUNWxfR2VwczBDc0hWbTlaOG9RMThzaGlPdHF1VUVGc0J5RjJyZUNFZ2pwcWlBbC1tc01hOEE5TG5FMnVGTnFldExQR0dQZGxXaG9wWkt1cHdPbVlJa2kxZU9CUjBoU0ZnN00wR2xGVHppX2RPUG1oZlpQOEZUTnMwM3YydUsxdXo1aElHaWZweTdyWmlycnpzM0lTOEZNNENuZVZwM2p6X1hvRDYxUjVmazlUUVFMVmhNNTFqWGNrWTdKbkR5QUNud0loSTM2Z2hQM3ctcVFFVkdTS01TbzZocWJiUVEyZ0gxU0JGT1B5UW5WaGkxQWhoaHRleDlKMmEzbV9SeEdWc3VNZzI5SnVKQ2lydXBmTFRzazZRQlBYOGdzM3ZpVjFYSmttTDc3U0tPYU9BYjVzYWd4cDdVaVBqZkJMY04weHd3Y3dtSXhxR3ZFTjNrN1lwM0tUVlhIaXYxTUMtZFpmSHgxUnIzclh5Y1dnMWlMQllsN2dqSnZNa0hKNzdRQ1BFNnNnaDM3MVhEZEYzSm5OVlpOMlFSYTRaNzkwVWphbG15UjBLajdibExDWF9WVExQM1djVC1NdHIyTXRKWk1XUGFxazJKX0luSFRMSExfTDFBNS1mOVc2RnBmZXVjREkxRmVhcVhRMmRQMk1UX0lmakRaR1h6VUNuaHk0Rw?oc=5",
-      "source": {
-        "id": "al-eqtisadiah",
-        "name": "Al Eqtisadiah",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 7
-      },
-      "publishedAt": "2026-12-23T04:23:10.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a1iszwdh",
-      "title": "سعوديات يشغلن مصنعا بالكامل في الرياض باستثمارات 15 مليون ريال سنويا - الاقتصادية",
-      "summary": "سعوديات يشغلن مصنعا بالكامل في الرياض باستثمارات 15 مليون ريال سنويا &nbsp;&nbsp; الاقتصادية",
-      "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxOTDRwMzJLajBqV3lGeGxYTjVFcDhjVU9vOEYxbnVsU09Sb1A3Y283bUNQNUIxdzRtSWpfb3JtWTlwVUF2QjZITlNSanAyeF9qREZRanEzXy1ldHppY3VPWHNnUm1kazllV01ONFlSWEpPQkRtZ2NtMk1QSk1WWGtFbnAyWk1ITDh4U0FnV09TM1BEeUliQVdzOVU1UlY3VDBzTkEzXzQwY0Izb1BGWnU5c0xBT0F3TmVsY1dLckpfZVpIYVdHS2JPVHl3NWhnZ3h3T09GUFpTczhteFhtRU9DWURYUlBFazgwQWphcmNRR01RbkktNnlFMjlwSVZIUkhBVGNLSXkwdWU1WUkzbjJMWHBPOFlqVWtQSW9Da2VKaTRMaHYxSDRCTDcwMjBFcFp5WnVzeEUwS2Rsel9YbHE0ekJNMlRHWDZCZnVHOW9EYXk3VFN0RXVLUjdmczlxTGlWQ3JrLUxXdW5mOTNubkE4NkhyQUdpTWZ4ejVKQ3BUbmNxYjJyUlRBdWJlWXh1elh1UkVnWU4xT1dqZUUzWE1SZXBULU44enNoQWVndUc2Y2g3MERPWHAxcWdwcGtCNUZBbG00X084Q1pCMUt2UXJsVmM5V044WlVVcjRHQ1JPdGFkcm9DNmpaQlBpNXZ1Z1ZpcDBEODZQeDNnMGJ4MEpyUWZhNHpyUEdVQ1ZfSWt6N25XanQ3TlJhbDlJR1BrcTZWQjVXdHNLN3FPYUhNRjlWZDVxUjZFOHhYRUpkckh5RGEzaEdoaUtyd3V6X3dFdw?oc=5",
-      "source": {
-        "id": "al-eqtisadiah",
-        "name": "Al Eqtisadiah",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 7
-      },
-      "publishedAt": "2026-12-23T04:23:10.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "economy",
-      "alsoBy": []
-    },
-    {
       "id": "arymj2f",
       "title": "اليابان: القيود الأمريكية الجديدة على الرقائق قد تمس سيادة دول أخرى - الاقتصادية",
       "summary": "اليابان: القيود الأمريكية الجديدة على الرقائق قد تمس سيادة دول أخرى &nbsp;&nbsp; الاقتصادية",
       "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxOWHpET1Ezb0pkMjl2R1hsY3lVSXZOaENwNE9WMjlXd1drM19VblNWczhFdHpCbkJaaFF3OWxYWjRkRGhyTnU3S05oaUJMVFl1eHQ0WmRsdGg1MDNBa1lMZlpOYnZQQmI0bjVJelVjNlJ3SXI3VTk0WUNtZ2tZS1Y3YjFDekdtX1lvdzVpbThJVzY4eElhQXZWU2hLY0d0ZEpJbm1ReTY4eUE3RGpudm1jUzZ3YmVUeFI1WGhnMEFZRzZMUFpJV0h2bUZURXV0V2kydElwWGFhc2hobTRXY240RTV0aWFUc0tJYmtkdGZSMVBGZXhoekUtcDRUNTIzaW1VdFlvMWExNnJVVDRiclVJQ05rUFRkUUxSSkJQelo0ZElQd19HbVBvbU9RTHlPbXBEd3NDN0huVzFfdC1WOVpBMkJoWmVNR19ldmExd0VDeFZINWlGLUFaTDV3ZUZTX0tGWkMyM3IwV3dNelY5ZWlFeG94a05uSHBCMmdyRTlUWXVvVzZzZkFfcmJkbWo4YVZ0Q0c1VmhiZS1EY1BSRC1CY0RlbXZ3X2lKRUFtS29kdWFNSzFuUERNanlYR2tJcGQyREgwOVdjNEZ5bnI2eVpOZzNvenJUeXVuQUVjTEg3RTVKcTRtX1h1SExTeEdKYmJGT2tSMW16YkNreno3azFzMkFONzk3bVFreEdTZUgxQkNQMmVWU0lwTFB6eWZjcklVaUpEX3ZUbGVkaVdra2tRNzRicTdLM2JkQ1VNc1RaOWlkM0ZjOWl5V29lMA?oc=5",
-      "source": {
-        "id": "al-eqtisadiah",
-        "name": "Al Eqtisadiah",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 7
-      },
-      "publishedAt": "2026-12-23T04:23:10.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a39rae3",
-      "title": "أسهم أوروبا ترتفع للجلسة الرابعة على التوالي وتقترب من ذروة أسبوعين - الاقتصادية",
-      "summary": "أسهم أوروبا ترتفع للجلسة الرابعة على التوالي وتقترب من ذروة أسبوعين &nbsp;&nbsp; الاقتصادية",
-      "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxPeExrc2ljT2NEYnRWVjU3MnFUWEdWTjFmN3lXLVkySk9pZ0hkelFIZ3g0RjRzN3RzQ1FPYUtSMlo5akZ6MllnUHpuaW9vWHRFMjZYaEFha2haUHhTNlNnMnRCcExlaEcxdGZEQW5kMnpfR25INXQwOEtNTTdRLTRYMUVoZVBIcVZ0ZkZQeEliZzZONGJXZ2xwbHlrVTBXbkVRZlFkWjBGcTNLQ1NveEN2U3R3NlNVdFhIdVdSbjhHeGdEdlMwSGdxc3JXWEtnZ1ctTWpROTFNUnFCNTJ4WVFOSDQyQXVpZDJGYUFUUWNBVkU4c0hvNWZPVWd4VktPNW5VVTBVTU1kaVd6Z0FTQ3JPeU9BTGRFOC1EOGJiZzI4YW9NTE9pWXM0YkZuWGxPTG9mbUgxS0ZEZjdaMWtMcVZ0WGFuZDJMQkhfeEdycHFYZDY3VElybG5FMVc5Mkp3LVBOR3F5SXFjVjdLSjdVbjEzWVUzYzFnWmlUSzd2WVJZeU9kVEVmVjZXTmNFdFl4b3ZNYkRGVlhaYlNMdHN2THBOY0trazdHVGt4NEhMZlVJcjE2M29DMTFvbDNhLWxrNXRQeXgzV3BndXI0eWd5dW8zdHU4ZTBvOHJDWUpSdzZIVGg1MEVIMTNJOTdPeEJhT2tMeUlRSjJEN2RybDJGREl4cVZVeG9NU0VfZ0kyTDlya21QbXptdFFJQVh0TVpxS2xtWW1GajVVY3gxSFBicllEdmpNczZKZmZua3lCTUhkR1JtX2Vzd1JBbF9IZE9rLXRqSzhN?oc=5",
       "source": {
         "id": "al-eqtisadiah",
         "name": "Al Eqtisadiah",
@@ -716,6 +2165,25 @@
       "tags": [],
       "lang": "ar",
       "category": "economy",
+      "alsoBy": []
+    },
+    {
+      "id": "a1d0wsdb",
+      "title": "عام / أمطار على منطقة الباحة - وكالة الأنباء السعودية",
+      "summary": "عام / أمطار على منطقة الباحة &nbsp;&nbsp; وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9DVEJvVV9Ed3czdk1OWUNDQ0NTUEhLNUt2LWg4V21uazBHMUdhZU9iTnhjcmlxZllLNDlTQTlTdl9TZ3VzU2c?oc=5",
+      "source": {
+        "id": "spa-ar",
+        "name": "وكالة الأنباء السعودية (واس)",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 1
+      },
+      "publishedAt": "2026-12-23T00:30:10.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "national",
       "alsoBy": []
     },
     {
@@ -1291,6 +2759,25 @@
         "العالم"
       ],
       "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a14pptad",
+      "title": "Saudi, Russian deputy foreign ministers meet in Moscow",
+      "summary": "Saudi, Russian deputy foreign ministers meet in Moscow &nbsp;&nbsp; Arab News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWUFNVDFlSmRlWVBZUlctQXdsemd0dW9KLVFLdzQ4Ukh1X29MVlFtTmpKU0tpT2ZKaW5VaWtfTFR6cGlna1BCRGlfa0NSQUNSTUxfMUx3U1FhdmFTc2E2ajBwYTFYTG52NDNEdEhoMTQ2TTlCWmtsVGZPanlaNXQ4dkxKUFJGU0VLcFVSWlRnZkhvOEplTWhlN0lETEl4eWts?oc=5",
+      "source": {
+        "id": "arab-news-ksa",
+        "name": "Arab News",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 1
+      },
+      "publishedAt": "2026-12-22T21:05:44.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "en",
       "category": "national",
       "alsoBy": []
     },
@@ -2038,25 +3525,6 @@
       "alsoBy": []
     },
     {
-      "id": "a1d0wsdb",
-      "title": "عام / أمطار على منطقة الباحة - وكالة الأنباء السعودية",
-      "summary": "عام / أمطار على منطقة الباحة &nbsp;&nbsp; وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9DVEJvVV9Ed3czdk1OWUNDQ0NTUEhLNUt2LWg4V21uazBHMUdhZU9iTnhjcmlxZllLNDlTQTlTdl9TZ3VzU2c?oc=5",
-      "source": {
-        "id": "spa-ar",
-        "name": "وكالة الأنباء السعودية (واس)",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 1
-      },
-      "publishedAt": "2026-12-22T18:30:10.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
       "id": "av4q0c7",
       "title": "مصر ترفع رسوم مغادرة مطار القاهرة إلى 30 دولاراً اعتباراً من يناير 2027",
       "summary": "مصر ترفع رسوم مغادرة مطار القاهرة إلى 30 دولاراً اعتباراً من يناير 2027 &nbsp;&nbsp; جريدة الرياض",
@@ -2113,6 +3581,25 @@
       "tags": [],
       "lang": "ar",
       "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a1jia83z",
+      "title": "سياحة وترفيه / \"المشاهد النباتية في رياض الخبراء\".. تنوع طبيعي يثري السياحة الريفية في القصيم - وكالة الأنباء السعودية",
+      "summary": "سياحة وترفيه / \"المشاهد النباتية في رياض الخبراء\".. تنوع طبيعي يثري السياحة الريفية في القصيم &nbsp;&nbsp; وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zSWFFdE4zb2t3TE1UYlhEWnJaa00zbUJOVDg3SnlQWVc4bVItb0NKTXZKd1VmRXJ4VDhDTHlwR3pMN2llUzZJaVNn?oc=5",
+      "source": {
+        "id": "spa-ar",
+        "name": "وكالة الأنباء السعودية (واس)",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 1
+      },
+      "publishedAt": "2026-12-22T18:24:11.000Z",
+      "image": null,
+      "tags": [],
+      "lang": "ar",
+      "category": "culture",
       "alsoBy": []
     },
     {
@@ -2273,25 +3760,6 @@
       ],
       "lang": "ar",
       "category": "sports",
-      "alsoBy": []
-    },
-    {
-      "id": "a6iytgb",
-      "title": "بلومبرغ: سلة للتجارة الإلكترونية تخطط لطرح أسهمها في السوق السعودي خلال 2027 - Argaam",
-      "summary": "بلومبرغ: سلة للتجارة الإلكترونية تخطط لطرح أسهمها في السوق السعودي خلال 2027 &nbsp;&nbsp; Argaam",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zZXRUamVJbWRlMVhkSVJjQkx0WVJGWmtIWnc2RXFMMWNPRE5nakUtdkN0dklIZWY0ZW92TmN3V0xpVEFrYjVKWk50YlNqamFuZ0s3QVFCUktPcm8xQTJublVjNGFIbmtZRkE?oc=5",
-      "source": {
-        "id": "argaam",
-        "name": "أرقام",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T18:03:50.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
       "alsoBy": []
     },
     {
@@ -2699,1481 +4167,6 @@
         "priority": 2
       },
       "publishedAt": "2026-12-22T16:34:44.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a137onrf",
-      "title": "Entertainment portal records over 4.3 million visits in 2026",
-      "summary": "RIYADH — The Entertainment Portal, the official platform serving investors in the entertainment sector, has recorded more than 4.3 million visits so far in 2026, with over 156,000 procedures completed through the platform. The portal, an initiative of the General Entertainment Authority (GEA), offers 45 e-services that meet the needs of investors and businesses at various stages of conducting…",
-      "url": "https://saudigazette.com.sa/article/667157/saudi-arabia/entertainment-portal-records-over-43-million-visits-in-2026",
-      "source": {
-        "id": "saudi-gazette",
-        "name": "Saudi Gazette",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T16:32:18.000Z",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/22/2813873.webp",
-      "tags": [
-        "SAUDI ARABIA"
-      ],
-      "lang": "en",
-      "category": "economy",
-      "alsoBy": []
-    },
-    {
-      "id": "ard8amy",
-      "title": "Saudi construction costs rise 2.3% year-on-year in November",
-      "summary": "RIYADH — Saudi Arabia’s Construction Cost Index (CCI) rose by 2.3 percent in November 2026 compared to the same month last year, according to the General Authority for Statistics (GASTAT). The annual increase was driven by a 2.2 percent rise in residential construction costs and a 2.7 percent increase in non-residential construction costs. In the non-residential sector, equipment and machinery…",
-      "url": "https://saudigazette.com.sa/article/667156/saudi-arabia/saudi-construction-costs-rise-23-year-on-year-in-november",
-      "source": {
-        "id": "saudi-gazette",
-        "name": "Saudi Gazette",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T16:29:52.000Z",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/22/2813872.webp",
-      "tags": [
-        "SAUDI ARABIA"
-      ],
-      "lang": "en",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "anxvwrj",
-      "title": "وزير المالية: نظام نزع الملكية الجديد يضمن التعويض العادل للملاك",
-      "summary": "وزير المالية: نظام نزع الملكية الجديد يضمن التعويض العادل للملاك &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE84aWI5eF8ybkR0LVVoUDdJV1BRUXBnQVkybHVTOTh2dThJdUgxM1FNQ0hnUmFHMTlPVThnOWU1S3pzWVROSGNR?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T16:24:50.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "awz5lj5",
-      "title": "Saudi defense minister, Greek PM discuss enhancing regional security",
-      "summary": "ATHENS — Saudi Minister of Defense Prince Khalid bin Salman met with Greek Prime Minister Kyriakos Mitsotakis at Maximos Mansion, the headquarters of the prime minister’s office, in the Greek capital, Athens on Tuesday. This was in line with the directives of the Saudi leadership. At the outset of the meeting, the defense minister conveyed the greetings of Custodian of the Two Holy Mosques King…",
-      "url": "https://saudigazette.com.sa/article/667155/saudi-arabia/saudi-defense-minister-greek-pm-discuss-enhancing-regional-security",
-      "source": {
-        "id": "saudi-gazette",
-        "name": "Saudi Gazette",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T16:23:37.000Z",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/22/2813841.webp",
-      "tags": [
-        "SAUDI ARABIA"
-      ],
-      "lang": "en",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "alfapb8",
-      "title": "ثقافي / فنون راطا والمنجور الصخرية تحضر في جناح إمارة منطقة حائل بمعرض \"واحة الأمن\" - وكالة الأنباء السعودية",
-      "summary": "ثقافي / فنون راطا والمنجور الصخرية تحضر في جناح إمارة منطقة حائل بمعرض \"واحة الأمن\" &nbsp;&nbsp; وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB4SmNqczhraHR3dThfREJDaEhXRVF3OEZwZF9jSEZkMzFaVjhrMGowRVRad3F1dWRpME5GalF3akNTLTF2T0E?oc=5",
-      "source": {
-        "id": "spa-ar",
-        "name": "وكالة الأنباء السعودية (واس)",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 1
-      },
-      "publishedAt": "2026-12-22T16:15:09.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "culture",
-      "alsoBy": []
-    },
-    {
-      "id": "a30trkb",
-      "title": "مناقشات السوق السعودي ليوم الأحد 20 ديسمبر 2026 - Argaam",
-      "summary": "مناقشات السوق السعودي ليوم الأحد 20 ديسمبر 2026 &nbsp;&nbsp; Argaam",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wRGZwckNlZHJneHhDcjFXdTQwTm9nOW94aVNOMUpFYzM0akJxOHBvRTdYQ2J2SzlIZ0lIUjVHVjd2LTk3LURoYUw2b3htekdUVWwtbGF6NjRUWTVMN1VULWhWR1JUZ3gyZkE?oc=5",
-      "source": {
-        "id": "argaam",
-        "name": "أرقام",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T16:09:47.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a10cfpr7",
-      "title": "ثقافي / أمير منطقة الجوف يدشن \"جولة التواصل\" لتعزيز القيم الوطنية والتلاحم المجتمعي - وكالة الأنباء السعودية",
-      "summary": "ثقافي / أمير منطقة الجوف يدشن \"جولة التواصل\" لتعزيز القيم الوطنية والتلاحم المجتمعي &nbsp;&nbsp; وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB6UjB6Und2aE5DVU42a1NKRGpBSjdkMVJNZHVBWUkyRDRJTDRLbEowSEw0ckYxck9PWmVYdkY3b2NkcExVUUE?oc=5",
-      "source": {
-        "id": "spa-ar",
-        "name": "وكالة الأنباء السعودية (واس)",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 1
-      },
-      "publishedAt": "2026-12-22T16:04:55.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "arw9oto",
-      "title": "Commercial registrations in financial, insurance sectors grow 12% in Q3 2026",
-      "summary": "RIYADH — The Ministry of Commerce has reported growth in commercial registrations for financial and insurance activities. The number of active commercial registrations in these activities recorded a growth of 12 percent, reaching 16,976 by the end of the third quarter of 2026, compared to 15,102 at the end of the same quarter in 2025.The growth was driven by efforts to develop the financial…",
-      "url": "https://saudigazette.com.sa/article/667154/saudi-arabia/commercial-registrations-in-financial-insurance-sectors-grow-12-in-q3-2026",
-      "source": {
-        "id": "saudi-gazette",
-        "name": "Saudi Gazette",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T15:48:19.000Z",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/22/2813802.webp",
-      "tags": [
-        "SAUDI ARABIA"
-      ],
-      "lang": "en",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "akow0ph",
-      "title": "في بيت الثقافة .. النقيدان يدشن كتاب العشوائية المنتظمة",
-      "summary": "في بيت الثقافة .. النقيدان يدشن كتاب العشوائية المنتظمة &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5MM0JwM09Ic3I4bU1CeEh2dWotZ1drWGR4RW1hRnNyWTkxUjliR0VLTnVkSFhmY1BzMXI5Z1NVTmQwWGF4bXhn?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T15:42:27.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "culture",
-      "alsoBy": []
-    },
-    {
-      "id": "amc3hte",
-      "title": "Commerce Ministry recalls 3,680 Ford vehicles over infotainment screen defect",
-      "summary": "RIYADH — The Ministry of Commerce has announced a recall of 3,680 Ford Bronco and Edge vehicles, model years 2021–2026. This is because the infotainment screen may suddenly go blank, preventing the rearview camera image from displaying when the vehicle is in reverse and increasing the risk of an accident. The ministry urged owners to contact the authorized dealers, Al Jazirah Vehicles Agencies…",
-      "url": "https://saudigazette.com.sa/article/667153/saudi-arabia/commerce-ministry-recalls-3680-ford-vehicles-over-infotainment-screen-defect",
-      "source": {
-        "id": "saudi-gazette",
-        "name": "Saudi Gazette",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T15:40:37.000Z",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/22/2813801.webp",
-      "tags": [
-        "SAUDI ARABIA"
-      ],
-      "lang": "en",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a3yfw8k",
-      "title": "AlUla Residents Celebrate Tantora with Arrival of Al-Marbaniyah",
-      "summary": "",
-      "url": "https://english.aawsat.com/node/5355683",
-      "source": {
-        "id": "asharq-al-awsat",
-        "name": "Asharq Al-Awsat",
-        "verified": true,
-        "saudiOnly": false,
-        "priority": 3
-      },
-      "publishedAt": "2026-12-22T15:26:54.000Z",
-      "image": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1921497_0.png.webp?VersionId=EdmWVN.HUCimZ4j_MvfPZ74p4dOhYxHr",
-      "tags": [
-        "CULTURE"
-      ],
-      "lang": "en",
-      "category": "culture",
-      "alsoBy": []
-    },
-    {
-      "id": "algkft5",
-      "title": "\"بوابة الترفيه\" تستقطب 242 ألف مستخدم و4.3 مليون زيارة في 2026 - الاقتصادية",
-      "summary": "\"بوابة الترفيه\" تستقطب 242 ألف مستخدم و4.3 مليون زيارة في 2026 &nbsp;&nbsp; الاقتصادية",
-      "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxQOGdQLTN1RUlDMlZRRjBJQUNSd0k3YWNUblVOZUpxODBqcWVCWFU0WkJrVEl6cVllbUx6X0xERjRfNGxxRFIxLXhwZEphZklhU1FfdldCSzBkVzZuRjN0Ui1LNXNjVnNWamZObFdROXM3aG1JTzlfQnN6V0lxb3lOVjg3WTNqSjJxWXRfeGdLSFBkRm96czRLRlRqOHZ6d2loX2hYLUNKaEpncF9lSHZjSDZCd1dPVTFhR3NQeWJQdTF6MkdzLWNCRjFjRXBpRnB1el81cXl4WmZ5QUZ6czRubjVrWEtEcjR6bVdyTTlld2o2WlNKemx6ZHNOa2NHYnRIczZvYzJRNFJMUzd6TjMyODlsRHhSZmJyYWNmVTBnX1NmYUlHQWw4TWhUOExjeUp1WmVzeDd6Vkt1NzVBZDNEZExTNFI1YnBtMjMzWHRuSXFHYnpodkhzazAzb3hoN1NKUU1lLVQzU2ZvV2dYN0xUalpoVllIb3hiWWFqYWNTYWtQR3hLQlpZSFFsNDRQVnJxOF9zdG1SYUQyQU1TZzlOUW1CV1BYMGM4eVF3ckI4cTRBWHVvYWpiUnRNUURfQTlzX1dHNWJ5ZVJJa0xCQnBBTzhMMmJRT0NYSm1EeVF6Z1phTEFfOHpnd0swQjRrWGlqRThXUGZn?oc=5",
-      "source": {
-        "id": "al-eqtisadiah",
-        "name": "Al Eqtisadiah",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 7
-      },
-      "publishedAt": "2026-12-22T15:14:05.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "arml0qq",
-      "title": "الوسائط - وكالة الأنباء السعودية",
-      "summary": "الوسائط &nbsp;&nbsp; وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmZHdqbEtTYXVicnRfTnhldUxWZU9iRk1vQkJDSGRkc1NCN0JQTXdmUUFyY3IzQXBGd0tRUFhrR3VkcGtlQ3hwZmx3X3hYQ2VlX0E?oc=5",
-      "source": {
-        "id": "spa-ar",
-        "name": "وكالة الأنباء السعودية (واس)",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 1
-      },
-      "publishedAt": "2026-12-22T15:10:35.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a1k4f3qa",
-      "title": "مصرف سورية المركزي يمنح \"برق\" السعودية ترخيصا أوليا للدفع الإلكتروني - الاقتصادية",
-      "summary": "مصرف سورية المركزي يمنح \"برق\" السعودية ترخيصا أوليا للدفع الإلكتروني &nbsp;&nbsp; الاقتصادية",
-      "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxPUWUtSnI0YzFFeDdITlhHVEpzTUZEa0M4bVBlWDhxSGQ1M1JfYzJ1T2hGT2dFMXI5WmlBVmgzYXJxZUktb0JnaHJSMm1MUWRZQnZmd2xEdDBNWmZGZ2Z3bUk0Mjl4V0ZyUnFtWUVZTzFJSXNMZ2xVNVNPTnJmaDV6V3l6Vkd2LVdudy1STU5mQnlGeTZrdmNOWFBWb1ViWVhfM1pqQUtaM24yVGtaN0M0VkN5cXNyWklZMmVnbWtKa28yWEVUVlU5bkRjZDBKaUZpVTFJVjlVZ2Y0UzhoZmRzeEE4emNmUWc5ODhrdncxRTRXdzVILXI1czl4b0otMTY2aDJNY3B1LWFjUlRObUVmSFNUbVdjV2lZWDZ3NGtRQkFyN3NFcXRYWWRWamFRUE8zakFSS011YWJ6U2JPT2lzdVY0NFdoSnk2akNzVkNvOVp6b3RiWHREVlc5NUFrclEyNE1QWjRkMHJUOU5yTG1td3h6MjZ6YUROSnBhaVdqY2FGRXdnaWJmdExpdmh4SklBOGpRRXhSei0wdmRSc2V6MGRoZF9fUE93OU1tMDZxRnZRUWlLYnAwUzJScURuMmY3ZTIyaWh4S05GdkRuYzNqVWZkWGx0cGp6VDlEakZOc2NjVjNYUHFqdzJDa3dzd3VwV3pHTkpRODF2aTRSNm85OXRfeHVwVmpNY2k0eDQ3YmNwellLNlFrSTdrRHBWUWhBc1EwaFdVTjJFanZZeEJsT3RTc0VUbTE2SzdVNmVQbWZuWWdCeVJYalM3Rk9tTzB1SWc?oc=5",
-      "source": {
-        "id": "al-eqtisadiah",
-        "name": "Al Eqtisadiah",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 7
-      },
-      "publishedAt": "2026-12-22T15:02:35.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "als1ile",
-      "title": "بريطاني يوثق حياة تهامة قبل 81 عامًا",
-      "summary": "التقط المصور البريطاني ويلفريد ثيسجر خلال رحلاته لمكافحة الجراد بين 1945 و1947 صورًا وثقت جلب الماء والأسواق والعمارة التقليدية في تهامة وعسير.",
-      "url": "https://www.alwatan.com.sa/article/%D8%A8%D8%B9%D8%AF-81-%D8%B9%D8%A7%D9%85%D8%A7-%D8%B5%D9%88%D8%B1-%D9%88%D9%84%D9%81%D8%B1%D9%8A%D8%AF-%D8%AB%D9%8A%D8%B3%D8%AC%D8%B1-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%AA%D9%87%D8%A7%D9%85%D8%A9",
-      "source": {
-        "id": "al-watan",
-        "name": "Al-Watan",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 6
-      },
-      "publishedAt": "2026-12-22T14:55:06.000Z",
-      "image": "https://media.alwatan.com.sa/uploads/2026/12/1797885160148-633370516.jpg",
-      "tags": [
-        "فن وثقافة"
-      ],
-      "lang": "ar",
-      "category": "culture",
-      "alsoBy": []
-    },
-    {
-      "id": "a1246xaj",
-      "title": "برعاية الملك سلمان.. الرياض تحتضن الدورة الرابعة من معرض ومنتدى مشروعات مدن متميزة في يونيو 2027",
-      "summary": "تنظّم وزارة البلديات والإسكان الدورة الرابعة من معرض ومنتدى «مشروعات مدن متميزة» في الرياض، من 20 إلى 24 يونيو 2027، تحت رعاية خادم الحرمين الشريفين. وتناقش الفعالية مستقبل المدن والتنمية الحضرية المستدامة والمدن الذكية، وتسعى إلى استقطاب الاستثمارات وتوسيع الشراكات.",
-      "url": "https://sabq.org/article/26qfvum",
-      "source": {
-        "id": "sabq",
-        "name": "صحيفة سبق",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T14:55:05.000Z",
-      "image": "https://media.sabq.org/news/2026/12/50a17c17-3af7-453f-b56b-93bf2dd5d357/w1600.webp",
-      "tags": [
-        "محليات"
-      ],
-      "lang": "ar",
-      "category": "culture",
-      "alsoBy": []
-    },
-    {
-      "id": "aagfkio",
-      "title": "Commerce Ministry warns of fraudulent offices promising to wipe out fines and debts through CR transfers",
-      "summary": "RIYADH — The Ministry of Commerce has issued a stern warning to owners of commercial establishments against falling prey to fraudulent offices and social media accounts falsely claiming to offer the clearance of fines, violations and outstanding debts in exchange for fees through the transfer of commercial registration ownership or its cancellation.The ministry said that after monitoring these…",
-      "url": "https://saudigazette.com.sa/article/667152/saudi-arabia/commerce-ministry-warns-of-fraudulent-offices-promising-to-wipe-out-fines-and-debts-through-cr-transfers",
-      "source": {
-        "id": "saudi-gazette",
-        "name": "Saudi Gazette",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T14:54:34.000Z",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/22/2813763.webp",
-      "tags": [
-        "SAUDI ARABIA"
-      ],
-      "lang": "en",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "aefgenr",
-      "title": "ارتفاع حصيلة انفجارات مصنع في صربيا إلى 20 قتيلاً",
-      "summary": "ارتفاع حصيلة انفجارات مصنع في صربيا إلى 20 قتيلاً &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBmUWlISWJ6cTFIX0dXMG9iVGVuaGtmTmttN0NnRjRhVjIyTUE1NHFWeDlQcVptcTNxYl9LdHkxeG1RWUYwZ3d3?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T14:51:55.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "aq07iq7",
-      "title": "ميندي يدعم الأهلي والغيابات تقلق النصر",
-      "summary": "قائد الأهلي إدوارد ميندي جاهز للمشاركة أمام النصر في نهائي كأس السوبر السعودي على ملعب جابر الأحمد الدولي بالكويت، فيما يفتقد النصر أربعة مدافعين بسبب الإصابة.",
-      "url": "https://www.alwatan.com.sa/article/%D9%85%D9%8A%D9%86%D8%AF%D9%8A-%D8%AC%D8%A7%D9%87%D8%B2-%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D9%88%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%B1%D8%A7%D9%87%D9%86-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B6%D8%BA%D8%B7",
-      "source": {
-        "id": "al-watan",
-        "name": "Al-Watan",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 6
-      },
-      "publishedAt": "2026-12-22T14:47:14.000Z",
-      "image": "https://media.alwatan.com.sa/uploads/2026/12/1797940919064-858909856.jpeg",
-      "tags": [
-        "رياضة"
-      ],
-      "lang": "ar",
-      "category": "sports",
-      "alsoBy": []
-    },
-    {
-      "id": "a440eqd",
-      "title": "«تقني الرياض» يوقّع مذكرة تفاهم مع القطاع الخاص في عفيف",
-      "summary": "وقّعت الإدارة العامة للتدريب التقني والمهني بمنطقة الرياض مذكرة تفاهم مع كيانات من القطاع الخاص في محافظة عفيف، لتفعيل برنامج «مزايا تقني». وتستهدف الشراكة توفير عروض وخصومات على الخدمات والمنتجات لمنسوبي المؤسسة العامة للتدريب التقني والمهني، وتوسيع نطاق المزايا المقدمة لهم.",
-      "url": "https://sabq.org/article/o10lyrz",
-      "source": {
-        "id": "sabq",
-        "name": "صحيفة سبق",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T14:46:00.000Z",
-      "image": "https://media.sabq.org/news/2026/12/235a4b5d-20db-4870-8731-fd4864e6c96e/w1600.webp",
-      "tags": [
-        "محليات"
-      ],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "agaa72e",
-      "title": "محافظ الطائف يستقبل الرئيس التنفيذي لتجمع الطائف الصحي",
-      "summary": "محافظ الطائف يستقبل الرئيس التنفيذي لتجمع الطائف الصحي &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1IODd2RWcxckNUQ2s2N2c1TTJlS0NNMU9JQWZfVFpjdzhZTlU3aGNHTGxiNnZ0N2xmdHl0T2Y3TmNib0ZHUXhV?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T14:42:52.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a1o5fn0h",
-      "title": "نائب أمير مكة يستقبل آل مذهب بمناسبة انتهاء رئاسته جامعة أم القرى",
-      "summary": "استقبل نائب أمير منطقة مكة المكرمة الأمير سعود بن مشعل بن عبدالعزيز، في مقر الإمارة، الدكتور معدي آل مذهب، بمناسبة انتهاء مهامه رئيسًا لجامعة أم القرى، وشكره على جهوده خلال فترة عمله. وثمّن آل مذهب دعم أمير المنطقة ونائبه لمسيرة الجامعة.",
-      "url": "https://sabq.org/article/Imtzd78",
-      "source": {
-        "id": "sabq",
-        "name": "صحيفة سبق",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T14:40:00.000Z",
-      "image": "https://media.sabq.org/news/2026/12/43ad79b3-d072-4d8e-95b8-227795207465/w1600.webp",
-      "tags": [
-        "محليات"
-      ],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a1hlvhoe",
-      "title": "بوسيتش وبوستيكوغلو لمن الغلبة",
-      "summary": "يلتقي الأهلي والنصر في نهائي كأس السوبر السعودي بالكويت، حيث يسعى مدربا الفريقين الهولندي مارينو بوسيتش والأسترالي أنجي بوستيكوغلو لتحقيق أول بطولة لكل منهما مع فريقه.",
-      "url": "https://www.alwatan.com.sa/article/%D8%A8%D9%88%D8%B3%D9%8A%D8%AA%D8%B4-%D9%88%D8%A8%D9%88%D8%B3%D8%AA%D9%8A%D9%83%D9%88%D8%BA%D9%84%D9%88-%D9%84%D9%85%D9%86-%D8%A7%D9%84%D8%BA%D9%84%D8%A8%D8%A9",
-      "source": {
-        "id": "al-watan",
-        "name": "Al-Watan",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 6
-      },
-      "publishedAt": "2026-12-22T14:38:13.000Z",
-      "image": "https://media.alwatan.com.sa/uploads/2026/12/1797950115494-729881381.jpg",
-      "tags": [
-        "رياضة"
-      ],
-      "lang": "ar",
-      "category": "sports",
-      "alsoBy": []
-    },
-    {
-      "id": "awm3cc9",
-      "title": "MoH urges flu vaccination amid high ICU rates among unvaccinated patients",
-      "summary": "RIYADH — The Saudi Ministry of Health revealed that nine out of every 10 patients with seasonal influenza who required admission to intensive care units during the current season had not been vaccinated. It stressed that annual vaccination is one of the most effective ways to prevent the disease and reduce the risk of serious complications. The ministry recommended that everyone, aged six months…",
-      "url": "https://saudigazette.com.sa/article/667151/saudi-arabia/moh-urges-flu-vaccination-amid-high-icu-rates-among-unvaccinated-patients",
-      "source": {
-        "id": "saudi-gazette",
-        "name": "Saudi Gazette",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T14:37:26.000Z",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/22/2813715.webp",
-      "tags": [
-        "SAUDI ARABIA"
-      ],
-      "lang": "en",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a1kdgkoo",
-      "title": "تحت رعاية خادم الحرمين .. وزارة البلديات والإسكان تُنظّم معرض ومنتدى \"مشروعات مدن متميزة\" يونيو المقبل",
-      "summary": "تحت رعاية خادم الحرمين .. وزارة البلديات والإسكان تُنظّم معرض ومنتدى \"مشروعات مدن متميزة\" يونيو المقبل &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0cHVIN2hwdW1USFJjT0FlQ1VLU3RxcDBpSmFlc0JOUHNzOTlUMVVTRjdrWTc4U19XSXRZV29rNE9vSHdKQzNJ?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T14:32:08.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "culture",
-      "alsoBy": []
-    },
-    {
-      "id": "aixrh3i",
-      "title": "«أسترازينيكا السعودية» ترعى حملة «عش بصحة» للتوعية بارتفاع ضغط الدم",
-      "summary": "أعلنت «عش بصحة» رعاية أسترازينيكا السعودية حملة وطنية للتوعية بارتفاع ضغط الدم وصحة القلب والأوعية الدموية. وتركز الحملة على تزويد الأفراد بإرشادات تساعدهم على فهم ضغط الدم والتحكم فيه، والتوعية بأهمية قياسه بانتظام والتدخل المبكر.",
-      "url": "https://sabq.org/article/7Pk7NOf",
-      "source": {
-        "id": "sabq",
-        "name": "صحيفة سبق",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T14:30:00.000Z",
-      "image": "https://media.sabq.org/news/2026/12/5450556d-4395-4ea6-8750-5613adc7b323/w1600.webp",
-      "tags": [
-        "محليات"
-      ],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a54mcba",
-      "title": "الخريِّف تُعلن ترسية عقد مع أمانة جدة بقيمة 89.4 مليون ريال - Argaam",
-      "summary": "الخريِّف تُعلن ترسية عقد مع أمانة جدة بقيمة 89.4 مليون ريال &nbsp;&nbsp; Argaam",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ETk51bjQ1ek1CMmszSzliMER4WjhGMmJ4QV83MUhmLWRnbDRVaFp6anhzd3JudXkyWXpyckZLbHNMOXczc1hLcmFablpOZWJJN3hjNGpnbjlwWWE2QzR6MEJLSGlIVGRlZlE?oc=5",
-      "source": {
-        "id": "argaam",
-        "name": "أرقام",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T14:28:11.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "economy",
-      "alsoBy": []
-    },
-    {
-      "id": "a1jwrirx",
-      "title": "«البلديات والإسكان» و«التخصيص» تطرحان تأهيل وتشغيل 50 حديقة عامة",
-      "summary": "أطلقت وزارة البلديات والإسكان، بالتعاون مع المركز الوطني للتخصيص، مرحلة طلب تقديم العروض للشركات والتحالفات المؤهلة مسبقاً، لتأهيل وتشغيل وصيانة 50 حديقة عامة في الشرقية والمدينة المنورة وجدة. ويشمل المشروع تطوير البنية التحتية والمساحات الخضراء والمناطق الترفيهية.",
-      "url": "https://sabq.org/article/3wf32r0",
-      "source": {
-        "id": "sabq",
-        "name": "صحيفة سبق",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T14:26:00.000Z",
-      "image": "https://media.sabq.org/news/2026/10/978d543e-ade9-4810-8493-fe33d9e82791/w960.webp",
-      "tags": [
-        "محليات"
-      ],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a1kwzpmc",
-      "title": "ميدغلف توقع عقداً لتقديم خدمات التأمين الصحي لموظفي السعودية للطاقة لمدة سنة - Argaam",
-      "summary": "ميدغلف توقع عقداً لتقديم خدمات التأمين الصحي لموظفي السعودية للطاقة لمدة سنة &nbsp;&nbsp; Argaam",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QZmlSS254cWVVY0E1SFNxSTQ1ZjVIYjNpeUYyUXRxSy15S1R1U0J1c0dOdzQ5RTlxdGJQMTlCaGN2Nm9vU0Mtc1N1dzBDVlNCR2gyNG5yemY5TEpyM25uWHVxbWVhd0RTemc?oc=5",
-      "source": {
-        "id": "argaam",
-        "name": "أرقام",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T14:22:37.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "azxkhk0",
-      "title": "Saudi Arabia slams repeated Iranian attacks on Kuwait",
-      "summary": "RIYADH — The Ministry of Foreign Affairs expressed Saudi Arabia's strongest condemnation of the repeated Iranian attacks on Kuwait using missiles and drones. In a statement, the ministry stated that Saudi Arabia reiterates its absolute rejection of these attacks, which constitute a violation of the sovereignty of Kuwait, a threat to its security and stability, and a breach of the principles of…",
-      "url": "https://saudigazette.com.sa/article/667150/saudi-arabia/saudi-arabia-slams-repeated-iranian-attacks-on-kuwait",
-      "source": {
-        "id": "saudi-gazette",
-        "name": "Saudi Gazette",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T14:15:36.000Z",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/22/2813695.webp",
-      "tags": [
-        "SAUDI ARABIA"
-      ],
-      "lang": "en",
-      "category": "tech",
-      "alsoBy": []
-    },
-    {
-      "id": "affr75w",
-      "title": "النزيلي: تحييد 473 حوثياً وهجوم مضاد يدحر الميليشيا في جبل صبر",
-      "summary": "النزيلي: تحييد 473 حوثياً وهجوم مضاد يدحر الميليشيا في جبل صبر &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9XVDE5c01Sbi02VmEybUl3M2hKYXhjb2Z6bmxzQm1QRDRRcVlCLVJ2T2ctMGZRbGtyblN0Wl9GZDFXbzRmY0E?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T14:12:43.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "ajzv0ak",
-      "title": "\"نماء للكيماويات\" تخسر 170 مليون ريال في عام وتوصي بزيادة رأسمالها - الاقتصادية",
-      "summary": "\"نماء للكيماويات\" تخسر 170 مليون ريال في عام وتوصي بزيادة رأسمالها &nbsp;&nbsp; الاقتصادية",
-      "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxPdldoUVhFSFY3cDdZWG9EMGlhWjdOS1I3clM4eEt1Z04zMnF4aEw4RHNCOXFXQnU4NjNtTFBQdGduYU9temtEcnAxaldNR3o1RUp4WGtaTHlITDRrVHhHMDlGNmpwTkU3MVNXTG8zWEF4RURxODNTMFpNamFJeXNidHlxNFlFV3UtTTlEbDgyX3FKTU93TUI3c3lBdWxZVURwcjFMT0NrZ2hnOGItUUVVdU1GbndvOWdvOEpMV1R3UERCOF95eTk5elVnSVVZRVhnQjE2Zm53VnlOMWN1OV9yVzhBY25nOVFTNVFBQnNsUGRvNGxaa1pSZE1FaGtMWG1MNGx6VlNjVF9hMkFqanVqRzdDaXlfNFFmUTh1eDQxTzVKTmNjcGpzMjhjQS1FbFJsaTRocENNc3RzMkJQNFcwWUJMSGhXam1hZ2dnQmJCSWxFNG1xdGZTVVZqWFRpZUtzN05NMTZmS0dqWXR6a25nUjdUM1BoTjFPN3FLMW1RUFZIWW9USFQ1MEI4SDI3NTlOYldMQTZiQ2lPVklacWlTNkIyM2J1ZnB2SVJCc0ljNlpXeUtyRmxPXzMtSWhSeVl5VE81YllGZnV2Vnh1QmJ2eVI5d0RvQ2RFV2xJOFAySjI4N25IOEVBcTRUNFREOUc1RjhxUkU5TmZLYkRjMXYzSC1HUVdheWpjQmNmYThrM2x4amN1cFBkOTZZNEJHUkpwZmhicg?oc=5",
-      "source": {
-        "id": "al-eqtisadiah",
-        "name": "Al Eqtisadiah",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 7
-      },
-      "publishedAt": "2026-12-22T14:09:37.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "economy",
-      "alsoBy": []
-    },
-    {
-      "id": "a1nz1a13",
-      "title": "مسيّرات الحوثي تتهاوى أمام الردع",
-      "summary": "تحالف دعم الشرعية يعلن اعتراض صاروخ باليستي وثلاث طائرات مسيّرة أطلقتها مليشيا الحوثي باتجاه الرياض وشرق وغرب المملكة، فيما شنت مقاتلاته غارات دقيقة على مواقع إمدادات وتحشيدات المليشيا في محافظة تعز.",
-      "url": "https://www.alwatan.com.sa/article/%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%AA%D8%AA%D9%87%D8%A7%D9%88%D9%89-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%B1%D8%AF%D8%B9",
-      "source": {
-        "id": "al-watan",
-        "name": "Al-Watan",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 6
-      },
-      "publishedAt": "2026-12-22T14:08:18.000Z",
-      "image": "https://media.alwatan.com.sa/uploads/2026/12/1797944795700-144861089.jpeg",
-      "tags": [
-        "سياسة"
-      ],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a96gwlx",
-      "title": "12 مليار دولار تعزز درع الفضاء السعودي",
-      "summary": "«بلومبرغ» ترصد صفقة بـ 12 مليار دولار تعزز قدرات السعودية الفضائية والدفاعية وتؤمّن الطاقة.",
-      "url": "https://www.alwatan.com.sa/article/12-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%AF%D8%B1%D8%B9-%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A",
-      "source": {
-        "id": "al-watan",
-        "name": "Al-Watan",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 6
-      },
-      "publishedAt": "2026-12-22T14:02:16.000Z",
-      "image": "https://media.alwatan.com.sa/uploads/2026/12/1797947925637-396817147.jpg",
-      "tags": [
-        "سياسة"
-      ],
-      "lang": "ar",
-      "category": "tech",
-      "alsoBy": []
-    },
-    {
-      "id": "a15jq4a6",
-      "title": "السفارة السعودية في فرنسا تنتقل بالكامل إلى مقرها الجديد بباريس",
-      "summary": "أعلنت السفارة السعودية في فرنسا انتقال جميع خدماتها وأقسامها إلى مقرها الجديد في باريس، داعيةً المراجعين إلى زيارته في 1 Rue Georges Berger, 75017 Paris. وأوضحت أن الخدمات القنصلية والتأشيرات متاحة أيضاً عبر مركز «تأشير» في كليشي.",
-      "url": "https://sabq.org/article/azydxok",
-      "source": {
-        "id": "sabq",
-        "name": "صحيفة سبق",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T14:00:00.000Z",
-      "image": "https://media.sabq.org/news/2026/12/e88787f3-787a-4651-a24a-81efa92eb400/w400.webp",
-      "tags": [
-        "محليات"
-      ],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a14oghfk",
-      "title": "18 سعوديا في القائمة.. رونالدو يختتم 2026 على عرش نادي الـ 100 - الاقتصادية",
-      "summary": "18 سعوديا في القائمة.. رونالدو يختتم 2026 على عرش نادي الـ 100 &nbsp;&nbsp; الاقتصادية",
-      "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxPckpLY0JidGhtVm01alNqdDF3M3NjSnlxazdmZ0Z5NTNFZzhTZFYwMmFocDczSE9SdjMxRVNJS29sN29ZdmNlS2FobE9BWHRvS3BkaWk5UEthVWdpQl9MNTIyOWdiSDl0WnFqSTFfMDFHYS1MSGx6OGVhbEZUZ21UU1B2cDc1VE5iMWlYVW9iRkxPNGlmcE9leFg1d0lhb2dmNUlTWDRhY1BfV0xSUWY4SE9lb2gxSzQ5ekV3YjFpWFU3ZUROWVhoamY1SHo5czF4ZWJkYmd5R2tzQ21GVlBUcXJGakQ5ZGc1VFVkV1RxeFQ5YUF5VVJUNUttZkVOOHlhU28yallxcjM0NThfTVBJS2VBeTcwR18tYTl0OVJidjVDNWV0WmFCMEVFaHdBeTJLUHFBdFp3MEJKX2JlaEU5OFVNVW00ZjRZVGdfamx3NEpVczV5c2Y1ajJuZVJUeFZnTFl6ZXNlYXlHanJqZXBfREkyeXNHMnVGQnNKVGlNcUpwbnhCMmdxN0hrTncyYmExRTVJdXdEWTBpOFdLbUNrWDBDN1pNYnhYYjlPb25YMmpDWVJGOEo4di14N29Sc0xLNlQyTUJOcERCQ09KWEE?oc=5",
-      "source": {
-        "id": "al-eqtisadiah",
-        "name": "Al Eqtisadiah",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 7
-      },
-      "publishedAt": "2026-12-22T13:57:29.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "ax4n9kg",
-      "title": "150 مستثمر وشركة أوزبكية يبحثون الفرص في 7 قطاعات سعودية - الاقتصادية",
-      "summary": "150 مستثمر وشركة أوزبكية يبحثون الفرص في 7 قطاعات سعودية &nbsp;&nbsp; الاقتصادية",
-      "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxNQVplWTlicEJvT1N2bHYtOW9LVi13ZFAyMUowODFiYU5fLXZDaWw2UzdUeGxfWXJibVUzTkFoUXJLUmF6MzRaSjdDV1NiVmhjWUFPM2JJdGI0M2RJODJxNlltX2JldFNQckV6bTJCSUk1VkhrT2RNbHJReVR6WFBpeU0yWUFNcHMzLTRTOUlFbGthRjdIOTlnejhfNDcyZGVQaW00VU5laExKc0E0cnBKXzNKUERxalpIZ1RoVENXOXgweEEwQTZBcEVPUS1JTHhkUWxwaUF3ZDBkSWdvcFRfcVNIZFNyOUlpWlM4NVB6N2ktSlI0cVFzVDJpWXJOSDI4bFFnVFVMMnhPUDk2cnZnemVYMHNGc2VxZkdWekE3d2FRQkFDNU5fME1rV25kWGkzVnJQNDNJN2k0UUQzOGF0NGU3cnFWR1l1X2ZUWkxCTDA1MHlXNkQ1djJpVlhQaDlpY2RjUDNIX3psNFY1WENQV0gzRWpoVWJMemN3Z25PaEZ3U3hFQlVIdWlLRzRGd1ZGamtuZXU1aUNULUZGM2JreGFnb3V2bXlMcThLLW41ZmhfS1QySDQzdldSSVBTOVl4VHN2S21LdGlrLWx1RDlycGpwWUNvaHRZT1VDb2kxVnY5UTBP?oc=5",
-      "source": {
-        "id": "al-eqtisadiah",
-        "name": "Al Eqtisadiah",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 7
-      },
-      "publishedAt": "2026-12-22T13:57:29.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "alcpekj",
-      "title": "العلا تحتفي بـ«الطنطورة» إيذانًا بحلول موسم المربعانية",
-      "summary": "نظّمت الهيئة الملكية لمحافظة العلا، بمشاركة الأهالي، اليوم احتفالية الطنطورة في ساحة الدرب بالبلدة القديمة، تزامنًا مع موسم المربعانية. واستعرضت الفعاليات دور المعلم التاريخي في تحديد المواسم الزراعية وتنظيم توزيع المياه، بمشاركة حرفيين ورواد أعمال ورواة، إلى جانب عروض موسيقية.",
-      "url": "https://sabq.org/article/big7yuv",
-      "source": {
-        "id": "sabq",
-        "name": "صحيفة سبق",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T13:56:00.000Z",
-      "image": "https://media.sabq.org/news/2026/12/705792ed-b18c-4e51-b214-f2831b628265/w1600.webp",
-      "tags": [
-        "ثقافة"
-      ],
-      "lang": "ar",
-      "category": "culture",
-      "alsoBy": []
-    },
-    {
-      "id": "axd1n14",
-      "title": "جولة الدفاع السعودية تواصل رسم تحالفاتها",
-      "summary": "وزير الدفاع الأمير خالد بن سلمان يصل أثينا لتعزيز الشراكات بعد لندن وروما بنجاح",
-      "url": "https://www.alwatan.com.sa/article/%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%B1%D8%B3%D9%85-%D8%AA%D8%AD%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D9%87%D8%A7",
-      "source": {
-        "id": "al-watan",
-        "name": "Al-Watan",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 6
-      },
-      "publishedAt": "2026-12-22T13:50:30.000Z",
-      "image": "https://media.alwatan.com.sa/uploads/2026/12/1797946764945-617850917.jpg",
-      "tags": [
-        "سياسة"
-      ],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "ay7v47p",
-      "title": "كأس المركز الوطني للصقور 2026 يجذب الزوار في الخبر",
-      "summary": "تستقطب فعاليات كأس المركز الوطني للصقور 2026 في الخبر زواراً من مختلف مناطق المملكة، للتعرف على موروث الصقارة. ويضم المعرض المصاحب قسم الأسلحة ومتحف شلايل ومنطقة لصقار المستقبل، فيما تُقام أشواط مسابقة الملواح صباحاً بالقرب من شاطئ نصف القمر.",
-      "url": "https://sabq.org/article/a83jg37",
-      "source": {
-        "id": "sabq",
-        "name": "صحيفة سبق",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T13:46:00.000Z",
-      "image": "https://media.sabq.org/news/2026/11/e9cab88d-79e1-445e-b281-a47ad5ac530d/w1280.webp",
-      "tags": [
-        "ثقافة"
-      ],
-      "lang": "ar",
-      "category": "culture",
-      "alsoBy": []
-    },
-    {
-      "id": "auuqfw5",
-      "title": "40 دقيقة أعادت الحياة إلى قلب شاب في الثانية والأربعين في مستشفى الدكتور محمد الفقيه",
-      "summary": "40 دقيقة أعادت الحياة إلى قلب شاب في الثانية والأربعين في مستشفى الدكتور محمد الفقيه &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5uN3FCR3ZnQzZXcmJELV9TdlZRQVFHa0JrMnY4MHE5cldQTjFPZmEyY0lfYmVabFdLQ0x4MnFpTzRsa1VfMmlr?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T13:37:32.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "axogf4m",
-      "title": "مؤشر الأسهم السعودية يغلق منخفضًا عند 9,889.85 نقطة",
-      "summary": "أغلق مؤشر الأسهم السعودية الرئيس منخفضاً 0.15 نقطة عند 9,889.85 نقطة، بتداولات بلغت 2.1 مليار ريال، وشملت 132 مليون سهم. وتراجعت أسهم 200 شركة، مقابل ارتفاع أسهم 63 شركة، فيما انخفض مؤشر السوق الموازية «نمو» 70.04 نقطة إلى 21,145.67 نقطة.",
-      "url": "https://sabq.org/article/rrtvvci",
-      "source": {
-        "id": "sabq",
-        "name": "صحيفة سبق",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T13:34:47.000Z",
-      "image": "https://media.sabq.org/news/2026/11/14356899-1c97-466e-9ae9-550bd344e491/w640.webp",
-      "tags": [
-        "أعمال"
-      ],
-      "lang": "ar",
-      "category": "economy",
-      "alsoBy": []
-    },
-    {
-      "id": "a1g5qu",
-      "title": "السعودية تُسند السودان وتحذر من حرب إقليمية",
-      "summary": "",
-      "url": "https://www.alwatan.com.sa/article/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B3%D9%86%D8%AF-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%88%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%AD%D8%B1%D8%A8-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9",
-      "source": {
-        "id": "al-watan",
-        "name": "Al-Watan",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 6
-      },
-      "publishedAt": "2026-12-22T13:34:43.000Z",
-      "image": "https://media.alwatan.com.sa/uploads/2026/12/1797946448804-458505268.png",
-      "tags": [
-        "سياسة"
-      ],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "ad9eiy1",
-      "title": "Cabinet: G20 presidency selection underscores Saudi Arabia’s global leadership and standing",
-      "summary": "RIYADH — The Council of Ministers hailed the G20 members’ selection of Saudi Arabia to assume the group’s presidency in 2030 as a powerful testament to the Kingdom’s global leadership, growing international stature and influential standing in the global community. Crown Prince and Prime Minister Mohammed bin Salman chaired the Cabinet session in Riyadh on Tuesday.The Cabinet emphasized that the…",
-      "url": "https://saudigazette.com.sa/article/667148/saudi-arabia/cabinet-g20-presidency-selection-underscores-saudi-arabias-global-leadership-and-standing",
-      "source": {
-        "id": "saudi-gazette",
-        "name": "Saudi Gazette",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T13:26:05.000Z",
-      "image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/22/2813672.webp",
-      "tags": [
-        "SAUDI ARABIA"
-      ],
-      "lang": "en",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a1tvlfmf",
-      "title": "سياحة وترفيه / \"المشاهد النباتية في رياض الخبراء\".. تنوع طبيعي يثري السياحة الريفية في القصيم - وكالة الأنباء السعودية",
-      "summary": "سياحة وترفيه / \"المشاهد النباتية في رياض الخبراء\".. تنوع طبيعي يثري السياحة الريفية في القصيم &nbsp;&nbsp; وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBQZTVsZXc1T1BjZ1hOdTVyemUteEpxTTU1ZFd5NEFyX0hwSEltZmNyMGdZT2NseFhFd0c5YzN4YXo3aXY2d0hIWEZB?oc=5",
-      "source": {
-        "id": "spa-ar",
-        "name": "وكالة الأنباء السعودية (واس)",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 1
-      },
-      "publishedAt": "2026-12-22T13:26:03.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "culture",
-      "alsoBy": []
-    },
-    {
-      "id": "a1eofrty",
-      "title": "سياسي / وزير الدفاع الإيطالي يستقبل سمو وزير الدفاع - وكالة الأنباء السعودية",
-      "summary": "سياسي / وزير الدفاع الإيطالي يستقبل سمو وزير الدفاع &nbsp;&nbsp; وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5BUDlTb2FLdzgzbFh6Qk5qejNBaWFXSGJHeUxraDg3OTN6LVdKVHA0U0tCeWtCdFJ1NmdoWS02Ym9GaGQ0eU9HTVJn?oc=5",
-      "source": {
-        "id": "spa-ar",
-        "name": "وكالة الأنباء السعودية (واس)",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 1
-      },
-      "publishedAt": "2026-12-22T13:13:24.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a1packn5",
-      "title": "اجتماعي / نائب أمير الحدود الشمالية يدشّن أعمال ومبادرات جمعية «نوافذ فنية» بالمنطقة - وكالة الأنباء السعودية",
-      "summary": "اجتماعي / نائب أمير الحدود الشمالية يدشّن أعمال ومبادرات جمعية «نوافذ فنية» بالمنطقة &nbsp;&nbsp; وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBSU2xFWkQ2N0NwU1ZLaEVGVU5xeTFaSjIzUDJ3MktkeGJNdGZHaWlCakdORDZjbFpBcXVuTXBFRjkwMVJYVHZIbE9B?oc=5",
-      "source": {
-        "id": "spa-ar",
-        "name": "وكالة الأنباء السعودية (واس)",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 1
-      },
-      "publishedAt": "2026-12-22T13:13:12.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a1dtskw0",
-      "title": "الأرصاد تتوقع هطول أمطار على مناطق بالمملكة الأسبوع المقبل",
-      "summary": "توقع المركز الوطني للأرصاد هطول أمطار على بعض مناطق المملكة خلال الأسبوع المقبل، وفقاً لمخرجات النموذج العددي السعودي. ونشر المركز التوقعات عبر حسابه الرسمي، من دون أن يحدد في المنشور المناطق المشمولة أو كميات الأمطار المتوقعة.",
-      "url": "https://sabq.org/article/pj5idws",
-      "source": {
-        "id": "sabq",
-        "name": "صحيفة سبق",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T13:07:26.000Z",
-      "image": "https://media.sabq.org/news/2026/12/9d2df814-052f-4559-be20-f78e0517d8a6/w1200.webp",
-      "tags": [
-        "محليات"
-      ],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a1ykel7p",
-      "title": "Saudi Arabia, Greece Coordinate Efforts to Boost Regional, Int’l Security",
-      "summary": "",
-      "url": "https://english.aawsat.com/node/5355613",
-      "source": {
-        "id": "asharq-al-awsat",
-        "name": "Asharq Al-Awsat",
-        "verified": true,
-        "saudiOnly": false,
-        "priority": 3
-      },
-      "publishedAt": "2026-12-22T13:02:25.000Z",
-      "image": "https://static.srpcdigital.com/styles/414x217/public/2026-12/M11524253.jpg.webp?VersionId=433pNZOHmIeITTz5p3bhMNyMXy.6TEg4",
-      "tags": [
-        "GULF"
-      ],
-      "lang": "en",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a1lsks1w",
-      "title": "محافظ الدرعية يتسلّم التقرير السنوي لهيئة الأمر بالمعروف",
-      "summary": "تسلّم محافظ الدرعية الأمير راكان بن سلمان بن عبدالعزيز التقرير السنوي للرئاسة العامة لهيئة الأمر بالمعروف والنهي عن المنكر لعام 1447هـ، خلال استقباله مدير فرعها بمنطقة الرياض الشيخ عبدالله الشبانات. وأكد المحافظ أهمية تعزيز التعاون والتنسيق مع الجهات ذات العلاقة بالمحافظة.",
-      "url": "https://sabq.org/article/2sffdo4",
-      "source": {
-        "id": "sabq",
-        "name": "صحيفة سبق",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T13:00:00.000Z",
-      "image": "https://media.sabq.org/news/2026/12/91fe5445-9f35-4577-a3fb-9f180c92a203/w1600.webp",
-      "tags": [
-        "محليات"
-      ],
-      "lang": "ar",
-      "category": "vision-2030",
-      "alsoBy": []
-    },
-    {
-      "id": "a122zwim",
-      "title": "المملكة تدين بأشد العبارات تكرار الاعتداءات الإيرانية على الكويت",
-      "summary": "أعربت وزارة الخارجية عن إدانة السعودية واستنكارها بأشد العبارات تكرار الاعتداءات الإيرانية على الكويت بالصواريخ والطائرات المسيّرة. وأكدت أن هذه الاعتداءات تنتهك سيادة الكويت وتهدد أمنها واستقرارها، مجددة تضامن المملكة معها في الإجراءات التي تتخذها للحفاظ على سيادتها وأمنها.",
-      "url": "https://sabq.org/article/51aszk9",
-      "source": {
-        "id": "sabq",
-        "name": "صحيفة سبق",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:44:43.000Z",
-      "image": "https://media.sabq.org/news/2026/11/796a8bcc-6945-405e-a4eb-2b9c4b8709f1/w1200.webp",
-      "tags": [
-        "محليات"
-      ],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": [
-        "جريدة الرياض",
-        "Al-Watan"
-      ]
-    },
-    {
-      "id": "a13k24zy",
-      "title": "اللائحة التنفيذية لنزع الملكية.. تعزيز حقوق الملاك ورفع كفاءة المشروعات التنموية",
-      "summary": "اللائحة التنفيذية لنزع الملكية.. تعزيز حقوق الملاك ورفع كفاءة المشروعات التنموية &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ZS1ltMXF3TGIwUUdKeUVwYWIzUUloT3hPc0o5TDd5a0lxS0xOaVBrbXhYeFFfOTdxU0Vmbkdmajg3dVNtMnpr?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:43:44.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "agv8cao",
-      "title": "سقوط صاروخ باليستي في صنعاء أطلقته الميليشيا من ذمار",
-      "summary": "سقوط صاروخ باليستي في صنعاء أطلقته الميليشيا من ذمار &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1oQlFmVGNjTWZJVFNFYi1wTVBBRklGRzJDaUNKeXhyVFF2T2NhUG4tMWZWQ0VkT1k2QXN5Nm9nWVhFWEZWTVE?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:42:54.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "ambg88y",
-      "title": "جامعة طيبة تدشّن الدورة الرياضية الخليجية الـ11 لطلبة الجامعات",
-      "summary": "دشّنت جامعة طيبة بالمدينة المنورة الدورة الرياضية الخليجية الـ11 لطلبة الجامعات ومؤسسات التعليم العالي، بمشاركة 26 جامعة وأكثر من 900 لاعب. وتشمل الدورة، التي تنطلق في 23 يناير المقبل، أكثر من 400 مواجهة في 8 ألعاب، وأُجريت قرعة منافسات 3 ألعاب جماعية.",
-      "url": "https://sabq.org/article/00f2vzt",
-      "source": {
-        "id": "sabq",
-        "name": "صحيفة سبق",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:40:00.000Z",
-      "image": "https://media.sabq.org/news/2026/12/b23ed5d4-8965-4590-9fc6-16075ff156e6/w1600.webp",
-      "tags": [
-        "رياضة"
-      ],
-      "lang": "ar",
-      "category": "sports",
-      "alsoBy": []
-    },
-    {
-      "id": "a1slsmoe",
-      "title": "العقارية تشتري 4 قطع أراضٍ من روشن في مخطط بجدة بقيمة 264.1 مليون ريال - Argaam",
-      "summary": "العقارية تشتري 4 قطع أراضٍ من روشن في مخطط بجدة بقيمة 264.1 مليون ريال &nbsp;&nbsp; Argaam",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rTXktZzZPa2hnblJvZ3dNVGdWUmVROGU4Tnp1Mk1zMF90eWZkSDN2ZU5McVdCTm9ZRzZjcXg0YVRRb293VG9OQWd6TWVlQXhpamxiTGdYQWhWSnVnd3I3ZU0yTEw2TlVkU3c?oc=5",
-      "source": {
-        "id": "argaam",
-        "name": "أرقام",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:38:00.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "vision-2030",
-      "alsoBy": []
-    },
-    {
-      "id": "a1m0l10m",
-      "title": "زوال الخطر عن منطقة نجران ودعوة للاستمرار في اتباع تعليمات الدفاع المدني",
-      "summary": "أفاد تنبيه بزوال الخطر عن منطقة نجران، داعياً السكان إلى الاستمرار في اتباع تعليمات الدفاع المدني حرصاً على سلامتهم. وشدد التنبيه على ضرورة تجنب التجمهر والتصوير نهائياً، والاتصال بالرقم 998 عند حدوث أي حالة طارئة.",
-      "url": "https://sabq.org/article/y43sik7",
-      "source": {
-        "id": "sabq",
-        "name": "صحيفة سبق",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:37:38.000Z",
-      "image": "https://media.sabq.org/news/2026/12/c27e08b9-a974-4cc5-8085-26c6a5804870/w1200.webp",
-      "tags": [
-        "محليات"
-      ],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "aznu9ya",
-      "title": "الدفاع المدني: إنذار مبكر في نجران للتحذير من خطر",
-      "summary": "أطلقت المنصة الوطنية للإنذار المبكر في حالات الطوارئ تنبيهاً لمنطقة نجران، للتحذير من خطر لم يُحدَّد نوعه في المعلومات المتاحة. وورد التنبيه في نص يتضمن ذكر المديرية العامة للدفاع المدني، دون توضيح موعد إطلاق الإنذار أو المواقع المعنية داخل المنطقة.",
-      "url": "https://sabq.org/article/z8zvwt5",
-      "source": {
-        "id": "sabq",
-        "name": "صحيفة سبق",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:34:27.000Z",
-      "image": "https://media.sabq.org/news/2026/12/3f3a185b-46b9-449a-90aa-a3f44f2b9708/w1200.webp",
-      "tags": [
-        "محليات"
-      ],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "af2nk7i",
-      "title": "روسيا تكثف استهداف منشآت الطاقة وخطوط الإمداد الأوكرانية",
-      "summary": "روسيا تكثف استهداف منشآت الطاقة وخطوط الإمداد الأوكرانية &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBidUg0WTgxWUp1SW9KOVdTbGRCY3I0VWsyNzhSVklmZHVEZEZ1R0c5RG45UDl5NkhuVWdhV1dLcHF5bEFjMnJr?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:34:07.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "aja6ibq",
-      "title": "المركبات الأمنية بمهرجان الإبل.. تاريخ يُروى وتطور تقني",
-      "summary": "المركبات الأمنية بمهرجان الإبل.. تاريخ يُروى وتطور تقني &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9MSUF4Ml9GRGRpX2QxNnFnT296cl80dF9DNWFNMkRNQnVTbmQ1bXpVd0p6SU05ME82SjQtV2RiR0NSaks3RkM0?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:33:07.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "culture",
-      "alsoBy": []
-    },
-    {
-      "id": "a7ehrih",
-      "title": "بتوجيه من القيادة.. وزير الدفاع يصل إلى عاصمة الجمهورية الهيلينية أثينا في زيارة رسمية",
-      "summary": "بتوجيه من القيادة.. وزير الدفاع يصل إلى عاصمة الجمهورية الهيلينية أثينا في زيارة رسمية &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE82UDNqRnhwaV84VGpBUklUTmdnR0kyemVzR0JnVGt5b0tQaDQweWtvU2NILWwwM2dhdTZGUjUyV1pKdzh2Vlpn?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:32:56.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a850k33",
-      "title": "علوم وتقنيات / (361) شابًا وفتاةً يشاركون في مشروع \"تمكين الكفاءات في الذكاء الاصطناعي\" بجازان - وكالة الأنباء السعودية",
-      "summary": "علوم وتقنيات / (361) شابًا وفتاةً يشاركون في مشروع \"تمكين الكفاءات في الذكاء الاصطناعي\" بجازان &nbsp;&nbsp; وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE53WWl2dlUxLXR2WXBpcmRoejZTM09fVV9mZmN3ZkNmdEpZS0hLbEtSYlpGS2d1eU5yN3NMeDNkOGZ5RVd0YkE?oc=5",
-      "source": {
-        "id": "spa-ar",
-        "name": "وكالة الأنباء السعودية (واس)",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 1
-      },
-      "publishedAt": "2026-12-22T12:31:15.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "tech",
-      "alsoBy": []
-    },
-    {
-      "id": "acm1upu",
-      "title": "أمير تبوك يدشّن غداً مهرجان الصناعات التحويلية للمنتجات الزراعية وملتقى \"نماء الشمال الغربي\"",
-      "summary": "أمير تبوك يدشّن غداً مهرجان الصناعات التحويلية للمنتجات الزراعية وملتقى \"نماء الشمال الغربي\" &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsQlJUUzRITm5MU2M2a09YQzVsR25KR0ZmMXkzUmkwd0tCOUFNeTdZM2lvRlBCakE3MUtqV192bDFpdVpxY1dn?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:30:35.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "culture",
-      "alsoBy": []
-    },
-    {
-      "id": "aohhrwk",
-      "title": "أمانة الشرقية تستعرض مؤشرات تحسين المشهد الحضري والخطط التطويرية لعام 2027",
-      "summary": "أمانة الشرقية تستعرض مؤشرات تحسين المشهد الحضري والخطط التطويرية لعام 2027 &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9MdFZZZ0xFRkFCVzlKelgyOC1JRkIzcXNqd2VTWWRQTE9TZG5tYXlmTlMxbEcyeHdKOF9ydlM3RTZUMkZGZUZF?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:30:35.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "af5c15z",
-      "title": "\"حركية\" تقدم مساعداتها العامة لـ31,523 مستفيداً ومستفيدة",
-      "summary": "\"حركية\" تقدم مساعداتها العامة لـ31,523 مستفيداً ومستفيدة &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1PeWEwVUFpUTVsanN0a2hNLVNhdlRzNy1Fd1M5bDQyUTQ2aFJKWlQyeTY3V25lUDQ3UlVVSzRpeDJLR29IRWFV?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:30:35.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "aendy0d",
-      "title": "التحالف الإسلامي العسكري لمحاربة الإرهاب يعزّز قدرات الكوادر الموريتانية في مواجهة الإرهاب منخفض التكاليف والحرب بالوكالة",
-      "summary": "التحالف الإسلامي العسكري لمحاربة الإرهاب يعزّز قدرات الكوادر الموريتانية في مواجهة الإرهاب منخفض التكاليف والحرب بالوكالة &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2czNieHJEblNYcm1abUNJNS1UWDd0Q0ZIX042UDRqc085Vk9fcmFGdDdsNnJzSVFuSHVmVDhRWWdRUHZFSnE0?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:30:29.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a1eqqfaf",
-      "title": "استهداف ناقلة نفط في ميناء البصرة العراقي",
-      "summary": "استهداف ناقلة نفط في ميناء البصرة العراقي &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBtSzlSNl9zbkJhS2tYOWtyTkRTR2o0SUZDMEhLLVQ0Y0hsR2Z6MUtFSnVnY21sT3NucV9aSGJKVkwzZ3V4TExZ?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:28:08.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a1ohwohi",
-      "title": "اقتصادي / أمير الجوف يرأس اجتماع اللجنة التنفيذية للإسكان التنموي بالمنطقة - وكالة الأنباء السعودية",
-      "summary": "اقتصادي / أمير الجوف يرأس اجتماع اللجنة التنفيذية للإسكان التنموي بالمنطقة &nbsp;&nbsp; وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1SWGItOTlNV2t3b3dFWkg4NFBXVGxDUHNTcEN0dzR4N01GbGE1SXVQX3BOUHNybTFLcURoclpEZkdqNjg3U2c?oc=5",
-      "source": {
-        "id": "spa-ar",
-        "name": "وكالة الأنباء السعودية (واس)",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 1
-      },
-      "publishedAt": "2026-12-22T12:25:52.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "ac01hu5",
-      "title": "اجتماعي / أمير منطقة القصيم يرأس اجتماع الجمعية العمومية لجمعية \"إنماء القصيم\" - وكالة الأنباء السعودية",
-      "summary": "اجتماعي / أمير منطقة القصيم يرأس اجتماع الجمعية العمومية لجمعية \"إنماء القصيم\" &nbsp;&nbsp; وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA3YW9WbXJUSTBranlVam43V1lEaFVEZmE4eHNCUHZZVEVDT1hNajVNT1dEUnpPUkNDbWZUeEl4b1hTSE9nSHc?oc=5",
-      "source": {
-        "id": "spa-ar",
-        "name": "وكالة الأنباء السعودية (واس)",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 1
-      },
-      "publishedAt": "2026-12-22T12:25:46.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a3bmq2y",
-      "title": "الأمم المتحدة تؤكد استمرار دورها في لبنان بعد انسحاب «اليونيفيل»",
-      "summary": "الأمم المتحدة تؤكد استمرار دورها في لبنان بعد انسحاب «اليونيفيل» &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2ZjZodGxTN3VpVXBzaTU0TFV4MU9MdndfRGNrZkdYWFFlSzJCX3JxTTRaSGJ5VmZYc3VuaXVoc1hKdW5kbEE?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:22:43.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "aqpmsul",
-      "title": "شهداء وجرحى في اعتداءات إسرائيلية متواصلة على قطاع غزة",
-      "summary": "شهداء وجرحى في اعتداءات إسرائيلية متواصلة على قطاع غزة &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pdVRCNWstSWlBY0hGck9vamZHclR4R1ZtV3JucXo5bkl3eEdNUnZYWlJMU0pTQTFXZGVPMjBYRjJ1TUFlNHNn?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:22:26.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a13ugjmf",
-      "title": "المجاعة تهدد ثلاث مناطق في جنوب السودان والجوع يطال أكثر من نصف السكان",
-      "summary": "المجاعة تهدد ثلاث مناطق في جنوب السودان والجوع يطال أكثر من نصف السكان &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KcVJCOGNQX1RBYW9HbHRVbW9aemVpTXRsWjQ0SW9ON2VrZ1JXZHR4QUJMaEpscEtZOTJUblhJQWx2R19mZzlF?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:21:37.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "ax5b8tw",
-      "title": "الأمم المتحدة تحذر من اتساع الحرب في السودان وامتدادها إلى دول المنطقة",
-      "summary": "الأمم المتحدة تحذر من اتساع الحرب في السودان وامتدادها إلى دول المنطقة &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0xWE5LZlRIcThXa3pDZVAtSkU2dzd5MUhFel9kck5lckZFM1RVSW4xWE14YWZHX3hnT3lJcVFrbHJsd0NwR3c4?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:21:37.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a1vkf7av",
-      "title": "سول تدعو إلى خفض التوترات وإحياء اتفاقيات السلام مع بيونغ يانغ",
-      "summary": "سول تدعو إلى خفض التوترات وإحياء اتفاقيات السلام مع بيونغ يانغ &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94RENrNjhQbHN3bHJNd0dTOFlReF9STXd6dXpYakh6ZTgzcFU4bjdWdHY3eWhaeV9yLUpBWWtyblUtZGZZN0Fj?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:21:37.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "aocegj4",
-      "title": "بكين تحذر من تسارع التسلح الياباني وتداعياته على أمن المنطقة",
-      "summary": "بكين تحذر من تسارع التسلح الياباني وتداعياته على أمن المنطقة &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5uQjlKaHlsdWstYTBQcDRnWDFVMFoyVG10ODNzd0J0cUg0TXliWTZMSGlwNEVLWlJJX2hRS3c0NVVZWWhaMnBz?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-22T12:21:37.000Z",
       "image": null,
       "tags": [],
       "lang": "ar",
