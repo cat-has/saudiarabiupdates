@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T22:53:17.135Z",
-  "generatedAtKSA": "2027-01-02T01:53:17+03:00",
+  "generatedAt": "2027-01-02T03:27:11.515Z",
+  "generatedAtKSA": "2027-01-02T06:27:11+03:00",
   "timezone": "Asia/Riyadh",
   "edition": "2027-01-02-AM",
   "sample": false,
@@ -113,20 +113,20 @@
   ],
   "stats": {
     "sourcesTried": 13,
-    "sourcesOk": 12,
-    "fetched": 400,
-    "irrelevant": 207,
-    "duplicates": 12,
-    "carriedOver": 126,
+    "sourcesOk": 5,
+    "fetched": 170,
+    "irrelevant": 86,
+    "duplicates": 2,
+    "carriedOver": 178,
     "published": 200,
     "sources": {
       "arab-news-ksa": {
-        "status": "ok",
-        "items": 100,
-        "kept": 3,
-        "usedFallback": true,
-        "fallbackError": "HTTP 403",
-        "error": null
+        "status": "error",
+        "items": 0,
+        "kept": 0,
+        "usedFallback": false,
+        "fallbackError": null,
+        "error": "no items in feed (fallback: HTTP 503)"
       },
       "saudi-gazette": {
         "status": "ok",
@@ -145,12 +145,12 @@
         "error": null
       },
       "al-arabiya-ksa": {
-        "status": "ok",
-        "items": 80,
-        "kept": 2,
-        "usedFallback": true,
-        "fallbackError": "HTTP 403",
-        "error": null
+        "status": "error",
+        "items": 0,
+        "kept": 0,
+        "usedFallback": false,
+        "fallbackError": null,
+        "error": "HTTP 403 (fallback: HTTP 503)"
       },
       "okaz": {
         "status": "ok",
@@ -163,18 +163,18 @@
       "al-watan": {
         "status": "ok",
         "items": 30,
-        "kept": 4,
+        "kept": 5,
         "usedFallback": false,
         "fallbackError": null,
         "error": null
       },
       "al-eqtisadiah": {
-        "status": "ok",
-        "items": 99,
-        "kept": 30,
-        "usedFallback": true,
-        "fallbackError": "HTTP 404",
-        "error": null
+        "status": "error",
+        "items": 0,
+        "kept": 0,
+        "usedFallback": false,
+        "fallbackError": null,
+        "error": "HTTP 404 (fallback: HTTP 503)"
       },
       "sauress": {
         "status": "error",
@@ -182,51 +182,93 @@
         "kept": 0,
         "usedFallback": false,
         "fallbackError": null,
-        "error": "HTTP 523 (fallback: HTTP 523; fallback returned 0 items)"
+        "error": "HTTP 523 (fallback: HTTP 503)"
       },
       "spa-ar": {
-        "status": "ok",
-        "items": 100,
-        "kept": 30,
-        "usedFallback": true,
-        "fallbackError": "no items in feed",
-        "error": null
+        "status": "error",
+        "items": 0,
+        "kept": 0,
+        "usedFallback": false,
+        "fallbackError": null,
+        "error": "no items in feed (fallback: HTTP 503)"
       },
       "sabq": {
         "status": "ok",
         "items": 50,
-        "kept": 10,
+        "kept": 7,
         "usedFallback": false,
         "fallbackError": null,
         "error": null
       },
       "alriyadh": {
-        "status": "ok",
-        "items": 100,
-        "kept": 30,
-        "usedFallback": true,
-        "fallbackError": "fetch failed",
-        "error": null
+        "status": "error",
+        "items": 0,
+        "kept": 0,
+        "usedFallback": false,
+        "fallbackError": null,
+        "error": "fetch failed (fallback: HTTP 503)"
       },
       "argaam": {
-        "status": "ok",
-        "items": 100,
-        "kept": 6,
-        "usedFallback": true,
-        "fallbackError": "no items in feed",
-        "error": null
+        "status": "error",
+        "items": 0,
+        "kept": 0,
+        "usedFallback": false,
+        "fallbackError": null,
+        "error": "HTTP 404 (fallback: HTTP 503)"
       },
       "alarabiya-ar": {
-        "status": "ok",
-        "items": 100,
-        "kept": 2,
-        "usedFallback": true,
-        "fallbackError": "HTTP 403",
-        "error": null
+        "status": "error",
+        "items": 0,
+        "kept": 0,
+        "usedFallback": false,
+        "fallbackError": null,
+        "error": "HTTP 403 (fallback: HTTP 503)"
       }
     }
   },
   "articles": [
+    {
+      "id": "asqfijj",
+      "title": "«الأرصاد»: أمطار غزيرة وسيول وبَرَد على 5 مناطق تمتد إلى غرب الرياض.. وصقيع شمال المملكة",
+      "summary": "توقّع المركز الوطني للأرصاد أمطارًا رعدية متوسطة إلى غزيرة اليوم السبت على أجزاء من الباحة ومكة المكرمة والمدينة المنورة والقصيم وحائل، مع سيول وبَرَد ورياح مثيرة للغبار.",
+      "url": "https://sabq.org/article/fmuqad9",
+      "source": {
+        "id": "sabq",
+        "name": "صحيفة سبق",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 2
+      },
+      "publishedAt": "2027-01-02T03:07:52.000Z",
+      "image": "https://media.sabq.org/news/2027/01/8f2cd785-ad9c-45f3-961a-aafc65d22fa1/w1280.webp",
+      "tags": [
+        "محليات"
+      ],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
+    {
+      "id": "a13deak1",
+      "title": "السعودية تدعو لإنهاء التصعيد بين أمريكا وإيران واستئناف الوساطة القطرية الباكستانية",
+      "summary": "",
+      "url": "https://www.alwatan.com.sa/article/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AF%D8%B9%D9%88-%D9%84%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A8%D9%8A%D9%86-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D9%88%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81",
+      "source": {
+        "id": "al-watan",
+        "name": "Al-Watan",
+        "verified": true,
+        "saudiOnly": true,
+        "priority": 6
+      },
+      "publishedAt": "2027-01-02T00:12:09.000Z",
+      "image": "https://media.alwatan.com.sa/uploads/2027/01/1798848710924-846213660.jpeg",
+      "tags": [
+        "سياسة"
+      ],
+      "lang": "ar",
+      "category": "national",
+      "alsoBy": []
+    },
     {
       "id": "a174852m",
       "title": "جماهير الديربي لـ«سبق»: الهلال بطل الشتاء.. والصدارة زرقاء.. والنصر افتقد اللمسة الأخيرة",
@@ -4105,44 +4147,6 @@
         "priority": 2
       },
       "publishedAt": "2026-12-31T16:57:26.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "ambllcp",
-      "title": "المملكة تتم ترتيب قرض دولي مجمّع بقيمة 5.3 مليارات دولار",
-      "summary": "المملكة تتم ترتيب قرض دولي مجمّع بقيمة 5.3 مليارات دولار &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE44clpXVlliZ0piQzVXZ3hYTkNCdm9YNWh0SHpFbUJSQnFJVDZwMkp2bDBzZVU0VUJhMWxsdzhwdl9YZ3lSalI0?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-31T16:57:26.000Z",
-      "image": null,
-      "tags": [],
-      "lang": "ar",
-      "category": "national",
-      "alsoBy": []
-    },
-    {
-      "id": "a1klr9xq",
-      "title": "الرياض- واس",
-      "summary": "الرياض- واس &nbsp;&nbsp; جريدة الرياض",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vaG9ENW5WUkhmM0prbHFvMmF1c1J6RVdMc05oNDkyc0dJQ1RldnV2Vzk1NXVHZ0p1M3NQdURxeDFRV1plUG5mczk1bTk?oc=5",
-      "source": {
-        "id": "alriyadh",
-        "name": "جريدة الرياض",
-        "verified": true,
-        "saudiOnly": true,
-        "priority": 2
-      },
-      "publishedAt": "2026-12-31T16:42:57.000Z",
       "image": null,
       "tags": [],
       "lang": "ar",
